@@ -13,8 +13,13 @@
 ## 1. Technologies
 
 Ruby 2.7.4
+
+Rails 6.1.4
+
 JavaScript
+
 HTML
+
 CSS
 
 ## 2. Running DTH
@@ -29,6 +34,7 @@ Run `rails db:migrate` to apply all Schema alterations.
 
 To use this project properly, is necessary to replace the credential files inside the project. Ask for an administrator the updated credential files, then go to project folder **Config** > **Credentials** and replace the files. With system console, run `EDITOR=nano rails credentials:edit --environment development` command to edit **YOUR** database information access (username and password).
 
+On terminal, run rails s and the system should be able to be used at any navigator with the link `http://localhost:3000/`
 
 
 ## 3. System Resources
