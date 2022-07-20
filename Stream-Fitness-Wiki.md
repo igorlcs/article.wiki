@@ -39,7 +39,7 @@ On terminal, run rails s and the system should be able to be used at any navigat
 
 ## 3. System Resources
 
-eeee
+Users tab: Listing all persons 
 
 ## 4. System Rules
 
