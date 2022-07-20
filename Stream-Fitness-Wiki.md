@@ -1,4 +1,4 @@
-![](https://ibb.co/VQHjCB2)
+![a](https://ibb.co/VQHjCB2)
 # Stream Fitness LLC Manual
 
 ## Summary
