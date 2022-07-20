@@ -1,4 +1,4 @@
-![a](https://ibb.co/VQHjCB2)
+![](https://ibb.co/VQHjCB2)
 # Stream Fitness LLC Manual
 
 ## Summary
@@ -10,12 +10,18 @@
 5. Releases
 6. Next Steps
 
-## Running Stream Fitness
+## 1. Technologies
 
-## Technologies
+## 2. Running Stream Fitness
 
 ddd
 
-## System Resources
+## 3. System Resources
 
 eeee
+
+## 4. System Rules
+
+## 5. Releases
+
+## 6. Next Steps
