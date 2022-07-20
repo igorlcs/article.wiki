@@ -1,5 +1,5 @@
-![](https://ibb.co/VQHjCB2)
-# Stream Fitness LLC Manual
+
+# DTH Manual
 
 ## Summary
 
