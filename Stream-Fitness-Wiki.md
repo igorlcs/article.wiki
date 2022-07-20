@@ -1,4 +1,4 @@
-![](https://i.im.ge/2022/07/20/F25H2y.png)
+![](https://ibb.co/VQHjCB2)
 # Stream Fitness LLC Manual
 
 ## Summary
