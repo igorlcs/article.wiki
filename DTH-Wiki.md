@@ -61,31 +61,31 @@ On terminal, run rails s and the system should be able to be used at any navigat
 
 ## 3. System Resources
 
-3.1 Dashboard tab: TBD
+**3.1 Dashboard tab: TBD**
 
 3.2 Users tab: Listing all persons registered on the system, showing what kind of user the are: if it is a student or a coach, email, phone and how many following and followers they have. Yet on the same place, three buttons are available: Edit, Show and Delete.
 
-3.2.1 Edit
+**3.2.1 Edit**
 
 On this tab can be edited user info like First name, Last name, Phone, Email, if this user is a coach or not by checking or unchecking the "Coach" box and the profile photo by clicking on "Search" button and uploading a new image. Location info can be edited, like Street, City, State and Zip code. All the Social Network Info can be edited too: Tiktok, Instagram, Business name and Bio. 
 
-3.2.1 Show
+**3.2.1 Show**
 
-This tab shows all user information's like Name, Email, Coach, Phone, Business Name, Instagram, TikTok, Street, City, State, Zip code, number of Following and Followers. If the User is a Coach, will be available a button to add New Students for him, and if the User is a Student, will be available a button do add @@@@@@@@@
+This tab shows all user information's like Name, Email, Coach, Phone, Business Name, Instagram, TikTok, Street, City, State, Zip code, number of Following and Followers. If the User is a Coach, will be available a button to add New Students for him, and if the User is a Student, will be available a button do add New Coaches.
 
-3.2.1 Delete
+**3.2.1 Delete**
 
-3.3 Events tab:
+**3.3 Events tab:**
 
-3.4 Groups tab:
+**3.4 Groups tab:**
 
-3.5 Podcast tab:
+**3.5 Podcast tab:**
 
-3.6 Library tab:
+**3.6 Library tab:**
 
-3.7 Schedule tab:
+**3.7 Schedule tab:**
 
-3.8 Custom Settings tab:
+**3.8 Custom Settings tab:**
 
 ## 4. System Rules
 
