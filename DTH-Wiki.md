@@ -3,12 +3,20 @@
 
 ## Summary
 
-1. Technologies
-2. Running Stream Fitness
-3. System Resources
-4. System Rules
-5. Releases
-6. Next Steps
+### 1. Technologies
+### 2. Running Stream Fitness
+### 3. System Resources
+### 3.1 Dashboard
+### 3.2 Users
+### 3.3 Events
+### 3.4 Groups
+### 3.5 Podcasts
+### 3.6 Library
+### 3.7 Schedule
+### 3.8 Custom Settings
+### 4. System Rules
+### 5. Releases
+### 6. Next Steps
 
 ## 1. Technologies
 
@@ -39,7 +47,21 @@ On terminal, run rails s and the system should be able to be used at any navigat
 
 ## 3. System Resources
 
-Users tab: Listing all persons 
+3.1 Dashboard tab: 
+
+3.2 Users tab: Listing all persons...
+
+3.3 Events tab:
+
+3.4 Groups tab:
+
+3.5 Podcast tab:
+
+3.6 Library tab:
+
+3.7 Schedule tab:
+
+3.8 Custom Settings tab:
 
 ## 4. System Rules
 
