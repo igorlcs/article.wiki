@@ -6,14 +6,28 @@
 ### 1. Technologies
 ### 2. Running Stream Fitness
 ### 3. System Resources
-### 3.1 Dashboard
-### 3.2 Users
-### 3.3 Events
-### 3.4 Groups
-### 3.5 Podcasts
-### 3.6 Library
-### 3.7 Schedule
-### 3.8 Custom Settings
+**3.1 Dashboard**
+
+**3.2 Users**
+
+**3.2.1 Edit**
+
+**3.2.2 Show**
+
+**3.2.3 Delete**
+
+**3.3 Events**
+
+**3.4 Groups**
+
+**3.5 Podcasts**
+
+**3.6 Library**
+
+**3.7 Schedule**
+
+**3.8 Custom Settings**
+
 ### 4. System Rules
 ### 5. Releases
 ### 6. Next Steps
@@ -47,9 +61,15 @@ On terminal, run rails s and the system should be able to be used at any navigat
 
 ## 3. System Resources
 
-3.1 Dashboard tab: 
+3.1 Dashboard tab: TBD
 
-3.2 Users tab: Listing all persons...
+3.2 Users tab: Listing all persons registered on the system, showing what kind of user the are: if it is a student or a coach, email, phone and how many following and followers they have. Yet on the same place, three buttons are available: Edit, Show and Delete.
+
+3.2.1 Edit
+
+3.2.1 Show
+
+3.2.1 Delete
 
 3.3 Events tab:
 
