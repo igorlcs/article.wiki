@@ -67,7 +67,11 @@ On terminal, run rails s and the system should be able to be used at any navigat
 
 3.2.1 Edit
 
+On this tab can be edited user info like First name, Last name, Phone, Email, if this user is a coach or not by checking or unchecking the "Coach" box and the profile photo by clicking on "Search" button and uploading a new image. Location info can be edited, like Street, City, State and Zip code. All the Social Network Info can be edited too: Tiktok, Instagram, Business name and Bio. 
+
 3.2.1 Show
+
+This tab shows all user information's like Name, Email, Coach, Phone, Business Name, Instagram, TikTok, Street, City, State, Zip code, number of Following and Followers. If the User is a Coach, will be available a button to add New Students for him, and if the User is a Student, will be available a button do add @@@@@@@@@
 
 3.2.1 Delete
 
