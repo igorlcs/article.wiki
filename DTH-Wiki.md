@@ -63,7 +63,12 @@ On terminal, run rails s and the system should be able to be used at any navigat
 
 **3.1 Dashboard tab: TBD**
 
-3.2 Users tab: Listing all persons registered on the system, showing what kind of user the are: if it is a student or a coach, email, phone and how many following and followers they have. Yet on the same place, three buttons are available: Edit, Show and Delete.
+**3.2 Users**
+
+Users tab: Listing all persons registered on the system, showing what kind of user the are: if it is a student or a coach, email, phone and how many following and followers they have. Yet on the same place, three buttons are available: Edit, Show and Delete.
+Yet on users tab, are available 2 other buttons: New user and All Users. 
+New user button will open a screen to register a fresh new user will all information's.
+All Users button will serve for show only Coach's, only student's or all users, depending of what option is selected.
 
 **3.2.1 Edit**
 
