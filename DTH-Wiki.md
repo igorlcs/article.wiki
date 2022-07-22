@@ -18,6 +18,12 @@
 
 **3.3 Events**
 
+**3.3.1 Edit**
+
+**3.3.2 Show**
+
+**3.3.3 Delete**
+
 **3.4 Groups**
 
 **3.5 Podcasts**
@@ -66,23 +72,46 @@ On terminal, run rails s and the system should be able to be used at any navigat
 **3.2 Users**
 
 Users tab: Listing all persons registered on the system, showing what kind of user the are: if it is a student or a coach, email, phone and how many following and followers they have. Yet on the same place, three buttons are available: Edit, Show and Delete.
+
 Yet on users tab, are available 2 other buttons: New user and All Users. 
+
 New user button will open a screen to register a fresh new user will all information's.
+
 All Users button will serve for show only Coach's, only student's or all users, depending of what option is selected.
 
 **3.2.1 Edit**
 
 This button will open a screen where can be edited user info like First name, Last name, Phone, Email, if this user is a coach or not by checking or unchecking the "Coach" box and the profile photo by clicking on "Search" button and uploading a new image. Location info can be edited, like Street, City, State and Zip code. All the Social Network Info can be edited too: Tiktok, Instagram, Business name and Bio. 
 
+At the end of this page, two buttons are available: Save and Back to User list.
+
+Save button will save all the alterations made.
+
+Back to User list will take you back to previous page (User list).
+
 **3.2.1 Show**
 
-This button will open a screen who shows all user information's like Name, Email, Coach, Phone, Business Name, Instagram, TikTok, Street, City, State, Zip code, number of Following and Followers. If the User is a Coach, will be available a button to add New Students for him, and if the User is a Student, will be available a button do add New Coaches.
+This button will open a screen who shows all user information's like Name, Email, Coach, Phone, Business Name, Instagram, TikTok, Street, City, State, Zip code, number of Following and Followers. If the User is a Coach, will be available a button to add New Students for him, and if the user is a Student, will be available a button do add New Coaches.
 
 **3.2.1 Delete**
 
 TBD
 
 **3.3 Events tab:**
+
+This tab will show all events created by a Coach. Will be displayed: 
+
+created at: date when the event was created;
+
+title: title of the event;
+
+description: a description of the event;
+
+start date: when the event starts;
+
+end date: when the event finish;
+
+ads: if the event will have any ads;
 
 **3.4 Groups tab:**
 
