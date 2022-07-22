@@ -99,19 +99,21 @@ TBD
 
 **3.3 Events tab:**
 
-This tab will show all events created by a Coach. Will be displayed: 
+This tab will show all events created by a Coach. Will be displayed: created at, title, description, start date, end date and ads.
 
-created at: date when the event was created;
+Will be available too a button named New event, to create a fresh new event.
 
-title: title of the event;
+**3.3.1 Edit**
 
-description: a description of the event;
+On this tab, will be possible edit all the information's registered when the event was created.
 
-start date: when the event starts;
+Save button will save all the alterations made.
 
-end date: when the event finish;
+Back to User list will take you back to previous page (User list).
 
-ads: if the event will have any ads;
+**3.3.2 Show**
+
+**3.3.3 Delete**
 
 **3.4 Groups tab:**
 
