@@ -34,6 +34,8 @@
 
 **4.5 Podcasts**
 
+**4.5.1 Show**
+
 **4.6 Library**
 
 **4.7 Schedule**
@@ -157,9 +159,15 @@ Underneath the groups information's, you will see a list of the user who are ins
 
 **4.4.3 Delete tab:**
 
-a
+This button will delete the group. When click on it, a new window will show up, asking if you really want to delete the group, because this action is irreversible. After deleted, the group cannot be restored.
 
 **4.5 Podcast tab:**
+
+This tab will show a list with all podcasts created. Is available a button named Refresh, to update the podcast list.
+
+**4.5.1 Show tab:**
+
+For each podcast listed, is available a button to show all information's about the podcast like Buzzsprout ID (Buzzsprout is a host for podcasts, and the ID is a identification for the account used), Description, Summary, Artist, Publish date, when it was inactivated, Custom URL (a custom link published by the owner/artist of the podcast), Tags, Duration, Episode number, Season Number, if it's explicit or not, if it's private or not and Total Plays of this podcast.
 
 **4.6 Library tab:**
 
