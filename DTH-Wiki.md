@@ -2,43 +2,53 @@
 # DTH Manual
 
 ## Summary
+### 1. What is DTH?
+### 2. Technologies
+### 3. Running Stream Fitness
+### 4. System Resources
+**4.1 Dashboard**
 
-### 1. Technologies
-### 2. Running Stream Fitness
-### 3. System Resources
-**3.1 Dashboard**
+**4.2 Users**
 
-**3.2 Users**
+**4.2.1 Edit**
 
-**3.2.1 Edit**
+**4.2.2 Show**
 
-**3.2.2 Show**
+**4.2.3 Delete**
 
-**3.2.3 Delete**
+**4.3 Events**
 
-**3.3 Events**
+**4.3.1 Edit**
 
-**3.3.1 Edit**
+**4.3.2 Show**
 
-**3.3.2 Show**
+**4.3.3 Delete**
 
-**3.3.3 Delete**
+**4.4 Groups**
 
-**3.4 Groups**
+**4.4.1 Edit**
 
-**3.5 Podcasts**
+**4.4.2 Show**
 
-**3.6 Library**
+**4.4.3 Delete**
 
-**3.7 Schedule**
+**4.5 Podcasts**
 
-**3.8 Custom Settings**
+**4.6 Library**
 
-### 4. System Rules
-### 5. Releases
-### 6. Next Steps
+**4.7 Schedule**
 
-## 1. Technologies
+**4.8 Custom Settings**
+
+### 5. System Rules
+### 6. Releases
+### 7. Next Steps
+
+## 1. What is DTH?
+
+DTH is a social network based in something with some objective. :grimacing:
+
+## 2. Technologies
 
 Ruby 2.7.4
 
@@ -50,7 +60,7 @@ HTML
 
 CSS
 
-## 2. Running DTH
+## 3. Running DTH
 
 First, is necessary to clone the project from main branch: `git clone git@github.com:sygnalgroup/dth-api.git`
 
@@ -65,11 +75,11 @@ To use this project properly, is necessary to replace the credential files insid
 On terminal, run rails s and the system should be able to be used at any navigator with the link `http://localhost:3000/`
 
 
-## 3. System Resources
+## 4. System Resources
 
-**3.1 Dashboard tab: TBD**
+**4.1 Dashboard tab: TBD**
 
-**3.2 Users**
+**4.2 Users**
 
 Users tab: Listing all persons registered on the system, showing what kind of user the are: if it is a student or a coach, email, phone and how many following and followers they have. Yet on the same place, three buttons are available: Edit, Show and Delete.
 
@@ -79,7 +89,7 @@ New user button will open a screen to register a fresh new user will all informa
 
 All Users button will serve for show only Coach's, only student's or all users, depending of what option is selected.
 
-**3.2.1 Edit**
+**4.2.1 Edit**
 
 This button will open a screen where can be edited user info like First name, Last name, Phone, Email, if this user is a coach or not by checking or unchecking the "Coach" box and the profile photo by clicking on "Search" button and uploading a new image. Location info can be edited, like Street, City, State and Zip code. All the Social Network Info can be edited too: Tiktok, Instagram, Business name and Bio. 
 
@@ -89,21 +99,21 @@ Save button will save all the alterations made.
 
 Back to User list will take you back to previous page (User list).
 
-**3.2.1 Show**
+**4.2.1 Show**
 
 This button will open a screen who shows all user information's like Name, Email, Coach, Phone, Business Name, Instagram, TikTok, Street, City, State, Zip code, number of Following and Followers. If the User is a Coach, will be available a button to add New Students for him, and if the user is a Student, will be available a button do add New Coaches.
 
-**3.2.1 Delete**
+**4.2.2 Delete**
 
 TBD
 
-**3.3 Events tab:**
+**4.3 Events tab:**
 
 This tab will show all events created by a Coach. Will be displayed: created at, title, description, start date, end date and ads.
 
 Will be available too a button named New event, to create a fresh new event.
 
-**3.3.1 Edit**
+**4.3.1 Edit**
 
 On this tab, will be possible edit all the information's registered when the event was created.
 
@@ -111,28 +121,42 @@ Save button will save all the alterations made.
 
 Back to User list will take you back to previous page (User list).
 
-**3.3.2 Show**
+**4.3.2 Show**
 
 This button will open a screen who shows all event information's like when it was created, Title, Description, Start date, End date and Time zone of the event. Yet on this page, a New Registration button is available to add users on event. When click on it, a new window will show a list of users who can be registered by clicking on Add button.
 
-**3.3.3 Delete**
+**4.3.3 Delete**
 
 This button will delete the event. When click on it, a new window will show up, asking if you really want to delete the event, because this action is irreversible. After deleted, the event cannot be restored.
 
-**3.4 Groups tab:**
+**4.4 Groups tab:**
 
-This tab will show all groups created.
+This tab will show all groups created. A button named New Group is available to create a fresh new group. For each group listed, will be a button to Edit, Show and Delete the group.
 
-**3.5 Podcast tab:**
+New Group button will show a page to put the Name of the group, if it is an active group (if you mark the checkbox, it will be active) and can be chosen a image for this group by clicking on Choose from Gallery button. Save button will save all information's and Back to group list will send you back to group list page.
 
-**3.6 Library tab:**
+**4.4.1 Edit tab:**
 
-**3.7 Schedule tab:**
+a
 
-**3.8 Custom Settings tab:**
+**4.4.2 Show tab:**
 
-## 4. System Rules
+a
 
-## 5. Releases
+**4.4.3 Delete tab:**
 
-## 6. Next Steps
+a
+
+**4.5 Podcast tab:**
+
+**4.6 Library tab:**
+
+**4.7 Schedule tab:**
+
+**4.8 Custom Settings tab:**
+
+## 5. System Rules
+
+## 6. Releases
+
+## 7. Next Steps
