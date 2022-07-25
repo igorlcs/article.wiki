@@ -137,7 +137,11 @@ New Group button will show a page to put the Name of the group, if it is an acti
 
 **4.4.1 Edit tab:**
 
-a
+On this tab, will be possible edit all the information's registered when the group was created.
+
+Save button will save all the alterations made.
+
+Back to group list will take you back to previous page (Group list). 
 
 **4.4.2 Show tab:**
 
@@ -156,6 +160,8 @@ a
 **4.8 Custom Settings tab:**
 
 ## 5. System Rules
+
+For now, when a group was tagged with inactive, there is no way to (a user) restore him back.
 
 ## 6. Releases
 
