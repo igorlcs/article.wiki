@@ -145,7 +145,9 @@ Back to group list will take you back to previous page (Group list).
 
 **4.4.2 Show tab:**
 
-a
+This button will open a screen who shows all event information's like ID, when it was created and the name of the group.
+
+Yet on this page, will be available a New user button to add new members for this group. When click on it, will show a window to choose users, and two buttons: Add and back to group.
 
 **4.4.3 Delete tab:**
 
