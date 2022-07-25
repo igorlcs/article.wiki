@@ -147,7 +147,13 @@ Back to group list will take you back to previous page (Group list).
 
 This button will open a screen who shows all event information's like ID, when it was created and the name of the group.
 
-Yet on this page, will be available a New user button to add new members for this group. When click on it, will show a window to choose users, and two buttons: Add and back to group.
+Yet on this page, will be available a New user button to add new members for this group.
+
+Save button will save all the alterations made.
+
+Back to Group list will take you back to previous page (Show Group).
+
+Underneath the groups information's, you will see a list of the user who are inside this group. For each user is available a button to Delete the user of the group. When click it, a new window will show up, asking if you really want to delete the user, because this action is irreversible. You can add the user again after this action.
 
 **4.4.3 Delete tab:**
 
