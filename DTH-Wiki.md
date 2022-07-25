@@ -113,9 +113,15 @@ Back to User list will take you back to previous page (User list).
 
 **3.3.2 Show**
 
+This button will open a screen who shows all event information's like when it was created, Title, Description, Start date, End date and Time zone of the event. Yet on this page, a New Registration button is available to add users on event. When click on it, a new window will show a list of users who can be registered by clicking on Add button.
+
 **3.3.3 Delete**
 
+This button will delete the event. When click on it, a new window will show up, asking if you really want to delete the event, because this action is irreversible. After deleted, the event cannot be restored.
+
 **3.4 Groups tab:**
+
+This tab will show all groups created.
 
 **3.5 Podcast tab:**
 
