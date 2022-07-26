@@ -52,15 +52,11 @@ DTH is a social network based in something with some objective. :grimacing:
 
 ## 2. Technologies
 
-Ruby 2.7.4
+Ruby v2.7.4
 
-Rails 6.1.4
+Rails v6.1.4
 
-JavaScript
-
-HTML
-
-CSS
+Mysql2 v0.5.3
 
 ## 3. Running DTH
 
