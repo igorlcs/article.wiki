@@ -181,7 +181,7 @@ There is some options on this tab after login with Acuity. Appointment type let 
 
 Underneath the Appointment type area, will be showed a table with two buttons, on the left side is a button showing the previous day and on de right day is a button showing the next day based on the date chosen in Appointment type date. In the middle of this two buttons, will be seen the date chosen previously.
 
-For more information about how to use Acuity, check official documentation on this link: https://support.squarespace.com/hc/en-us/categories/360002203512-Squarespace-Scheduling
+For more information about how to use Acuity, check official documentation on this [link](https://support.squarespace.com/hc/en-us/categories/360002203512-Squarespace-Scheduling).
 
 **4.8 Custom Settings tab:**
 
