@@ -171,9 +171,13 @@ For each podcast listed, is available a button to show all information's about t
 
 **4.6 Library tab:**
 
+On this tab all users can upload and use all images and videos available. Inside this tab, another three new tabs are available: Upload, Images and Videos. In Upload tab, can be uploaded images and videos when click on Choose file button.
+
 **4.7 Schedule tab:**
 
 **4.8 Custom Settings tab:**
+
+TBD
 
 ## 5. System Rules
 
@@ -181,4 +185,8 @@ For now, when a group was tagged with inactive, there is no way to (a user) rest
 
 ## 6. Releases
 
+TBD
+
 ## 7. Next Steps
+
+TBD
