@@ -175,11 +175,13 @@ On this tab all users can upload and use all images and videos available. Inside
 
 **4.7 Schedule tab:**
 
-On this tab, with an Acuity account is possible to manage a schedual for a podcast. To connect your account, is available a button named Connect to Acuity, then you will be redirected for website login and when the account is connected, you will be redirected back to DTH Schedule page to manage the schedule. Each user has their on acuity account, where all specific configurations can be done.
+On this tab, with an Acuity account is possible to manage a schedule for a podcast. To connect your account, is available a button named Connect to Acuity, then you will be redirected for website login and when the account is connected, you will be redirected back to DTH Schedule page to manage the schedule. Each user has their on acuity account, where all specific configurations can be done.
 
-There is some options on this tab after login with Acuity. Appointment type let you choose with schedule will be used (with will prevously configured on acuity account), Date - where is choosen manually the day that will be managed and a button named View Times to show what is avaiable or not for the day choosen.
+There is some options on this tab after login with Acuity. Appointment type let you choose with schedule will be used (with will previously configured on acuity account), Date - where is chosen manually the day that will be managed and a button named View Times to show what is available or not for the day chosen.
 
-Underneath the Appointment type area, will be showed a table with two buttons, on the left side is a button showing the previous day and on de right day is a button showing the next day based on the date choosen in Appointment type date. In the middle of this two buttons, will be seen the date choosen previously.
+Underneath the Appointment type area, will be showed a table with two buttons, on the left side is a button showing the previous day and on de right day is a button showing the next day based on the date chosen in Appointment type date. In the middle of this two buttons, will be seen the date chosen previously.
+
+For more information about how to use Acuity, check official documentation on this link: https://support.squarespace.com/hc/en-us/categories/360002203512-Squarespace-Scheduling
 
 **4.8 Custom Settings tab:**
 
