@@ -75,7 +75,7 @@ On terminal, run rails s and the system should be able to be used at any navigat
 
 ## 4. System Resources
 
-**4.1 Dashboard tab: TBD**
+**4.1 Dashboard tab: _TBD_**
 
 **4.2 Users**
 
@@ -103,7 +103,7 @@ This button will open a screen who shows all user information's like Name, Email
 
 **4.2.2 Delete**
 
-TBD
+_TBD_
 
 **4.3 Events tab:**
 
@@ -181,7 +181,7 @@ For more information about how to use Acuity, check official documentation on th
 
 **4.8 Custom Settings tab:**
 
-TBD
+_TBD_
 
 ## 5. System Rules
 
@@ -189,8 +189,8 @@ For now, when a group was tagged with inactive, there is no way to (a user) rest
 
 ## 6. Releases
 
-TBD
+_TBD_
 
 ## 7. Next Steps
 
-TBD
+_TBD_
