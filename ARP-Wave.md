@@ -9,9 +9,9 @@
 
 **4.2 Devices**
 
-**4.2.1 New Device:**
+**4.2.1 New Device**
 
-**4.2.2 Show:**
+**4.2.2 Show**
 
 **4.3 Categories**
 
@@ -71,6 +71,14 @@ This tab shows all devices registered on the system and let you register new dev
 Before the table where the devices are registered, is available a button named New device where you can register a fresh new device, with Name, First digits, Description, Price and an image. On this screen, another two buttons are available: Back to Device list and Save. Back to Device list will send you back to device list and Save button will register the new device on the system.
 
 **4.2.2 Show:**
+
+Show button will redirect you to a page where you will see all the device information's. Yet on this page, a drop down button is available on the top right corner, named Actions. That button has 3 options: Back, Edit and Delete.
+
+Back button will redirect you to the device list page.
+
+Edit button let you edit all the information about the device.
+
+Delete button will open a alert box asking if you are sure you want to delete. If click yes, the device will be deleted immediately, if click cancel, the alert box will be closed and you will see the Show screen again.
 
 ### 5. System Rules
 
