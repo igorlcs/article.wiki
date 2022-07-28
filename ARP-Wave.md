@@ -80,6 +80,14 @@ Edit button let you edit all the information about the device.
 
 Delete button will open a alert box asking if you are sure you want to delete. If click yes, the device will be deleted immediately, if click cancel, the alert box will be closed and you will see the Show screen again.
 
+**4.3 Categories**
+
+
+
+**4.4 Users**
+
+**4.5 Protocols**
+
 ### 5. System Rules
 
 Dashboard: Draft protocols are not counted in the Total Protocols card.
