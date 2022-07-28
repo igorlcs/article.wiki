@@ -4,7 +4,7 @@
 ## Summary
 ### 1. What is DTH?
 ### 2. Technologies
-### 3. Running Stream Fitness
+### 3. Running DTH
 ### 4. System Resources
 **4.1 Dashboard**
 
