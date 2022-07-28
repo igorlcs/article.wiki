@@ -3,11 +3,15 @@
 ## Summary
 ### 1. What is ARP Wave?
 ### 2. Technologies
-### 3. Running ARp Wave
+### 3. Running ARP Wave
 ### 4. System Resources
 **4.1 Dashboard**
 
 **4.2 Devices**
+
+**4.2.1 New Device:**
+
+**4.2.2 Show:**
 
 **4.3 Categories**
 
@@ -60,13 +64,13 @@ Dashboard tab will show the quantity of Protocols, Users, Devices em Subscribers
 
 **4.2 Devices**
 
-Users tab: Listing all persons registered on the system, showing what kind of user the are: if it is a student or a coach, email, phone and how many following and followers they have. Yet on the same place, three buttons are available: Edit, Show and Delete.
+This tab shows all devices registered on the system and let you register new devices.
 
-Yet on users tab, are available 2 other buttons: New user and All Users. 
+**4.2.1 New Device:**
 
-New user button will open a screen to register a fresh new user will all information's.
+Before the table where the devices are registered, is available a button named New device where you can register a fresh new device, with Name, First digits, Description, Price and an image. On this screen, another two buttons are available: Back to Device list and Save. Back to Device list will send you back to device list and Save button will register the new device on the system.
 
-All Users button will serve for show only Coach's, only student's or all users, depending of what option is selected.
+**4.2.2 Show:**
 
 ### 5. System Rules
 
