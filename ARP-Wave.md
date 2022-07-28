@@ -3,7 +3,7 @@
 ## Summary
 ### 1. What is ARP Wave?
 ### 2. Technologies
-### 3. Running Stream Fitness
+### 3. Running ARp Wave
 ### 4. System Resources
 **4.1 Dashboard**
 
@@ -51,3 +51,26 @@ Run `rails db:migrate` to apply all Schema alterations.
 To use this project properly, is necessary to replace the credential files inside the project. Ask for an administrator the updated credential files, then go to project folder **Config** > **Credentials** and replace the files. With system console, run `EDITOR=nano rails credentials:edit --environment development` command to edit **YOUR** database information access (username and password).
 
 On terminal, run `rails s` and in another terminal tab run `./bin/webpack-dev-server` and the system should be able to be used at any navigator with the link `http://localhost:3000/`. Another way to execute this project is running `foreman start -f Procfile.dev`, then will not be necessary use two different terminals.
+
+## 4. System Resources
+
+**4.1 Dashboard tab**
+
+Dashboard tab will show the quantity of Protocols, Users, Devices em Subscribers are registered on the system. Except Subscribers, the other cards has a button named "View all", who redirects you to the respective tab.
+
+**4.2 Devices**
+
+Users tab: Listing all persons registered on the system, showing what kind of user the are: if it is a student or a coach, email, phone and how many following and followers they have. Yet on the same place, three buttons are available: Edit, Show and Delete.
+
+Yet on users tab, are available 2 other buttons: New user and All Users. 
+
+New user button will open a screen to register a fresh new user will all information's.
+
+All Users button will serve for show only Coach's, only student's or all users, depending of what option is selected.
+
+### 5. System Rules
+
+Dashboard: Draft protocols are not counted in the Total Protocols card.
+
+### 6. Releases
+### 7. Next Steps
