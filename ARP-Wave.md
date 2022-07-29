@@ -82,7 +82,21 @@ Delete button will open a alert box asking if you are sure you want to delete. I
 
 **4.3 Categories**
 
+This tab will show all the exercises categories created on the system. Will be showed Name, Description and if the category is active or not. Two other buttons are available: New category and Show.
 
+**4.3.1 New Category:**
+
+Before the table where the categories are registered, is available a button named New category where you can register a fresh new category, with Name, Description, an image and a checkbox to set the category to active or inactive. On this screen, another two buttons are available: Back to Category list and Save. Back to Category list will send you back to category list and Save button will register the new category on the system.
+
+**4.3.2 Show:**
+
+Show button will redirect you to a page where you will see all the category information's. Yet on this page, a drop down button is available on the top right corner, named Actions. That button has 3 options: Back, Edit and Delete.
+
+Back button will redirect you to the category list page.
+
+Edit button let you edit all the information about the category.
+
+Delete button will open a alert box asking if you are sure you want to delete. If click yes, the category will be deleted immediately, if click cancel, the alert box will be closed and you will see the Show screen again.
 
 **4.4 Users**
 
@@ -91,6 +105,10 @@ Delete button will open a alert box asking if you are sure you want to delete. I
 ### 5. System Rules
 
 Dashboard: Draft protocols are not counted in the Total Protocols card.
+
+Devices: If a device is deleted, **all** protocols who are using this device will be **deleted permanently** too.
+
+Categories: If a category is deleted, **all** protocols who are using this category will be **deleted permanently** too.
 
 ### 6. Releases
 ### 7. Next Steps
