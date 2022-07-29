@@ -100,6 +100,8 @@ Delete button will open a alert box asking if you are sure you want to delete. I
 
 **4.4 Users**
 
+This tab will show all the users registered on the system. Will be showed Name, Email and phone of each user. Two other buttons are available: New user and Show.
+
 **4.5 Protocols**
 
 ### 5. System Rules
