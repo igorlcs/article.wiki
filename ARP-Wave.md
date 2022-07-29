@@ -11,9 +11,13 @@
 
 **4.2.1 New Device**
 
-**4.2.2 Show**
+**4.2.2 Show (Device)**
 
 **4.3 Categories**
+
+**4.3.1 New Category**
+
+**4.3.2 Show (Category)**
 
 **4.4 Users**
 
