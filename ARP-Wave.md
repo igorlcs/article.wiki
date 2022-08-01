@@ -116,7 +116,7 @@ Before the table where the users are registered, is available a button named New
 
 On this screen, another two buttons are available: Back to Category list and Save. Back to Category list will send you back to category list and Save button will register the new category on the system.
 
-**4.4.2 Show: **
+**4.4.2 Show:**
 
 Show button will redirect you to a page where you will see all the user information's. Yet on this page, a drop down button is available on the top right corner, named Actions. That button has 3 options: Back, Edit and Delete.
 
