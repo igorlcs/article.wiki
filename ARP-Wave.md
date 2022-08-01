@@ -136,6 +136,14 @@ A Log will count when the user join and click in the image of the question.
 
 **4.5 Protocols**
 
+This tab will show all the protocols registered on the system. Will be displayed Name, Status, Price, Renew Price, Type and Image. Two other buttons are available: New protocol and Show.
+
+**4.5.1 New Protocol**
+
+Before the table where the protocols are registered, is available a button named New protocol where you can register a fresh new protocol, with Name, Description, Type of protocol, Category, Device, Price of protocol, Renew price,Status, Image and Video. 
+
+On this screen, another two buttons are available: Back to Protocol list and Save. Back to Protocol list will send you back to protocol list and Save button will register the new protocol on the system.
+
 ### 5. System Rules
 
 Dashboard: Draft protocols are not counted in the Total Protocols card.
