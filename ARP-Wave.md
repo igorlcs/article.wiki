@@ -126,13 +126,13 @@ Edit button let you edit all the information about the user.
 
 Delete button will open a alert box asking if you are sure you want to delete. If click yes, the user will be deleted immediately, if click cancel, the alert box will be closed and you will see the Show screen again.
 
-Another button available is New Device, who let you add a device for this user.
+Another button available is New Device, who let you add a device for this user with a Device and his Serial Number (both fields are required).
 
 Two tables are displayed after Show User table: Devices and Protocols.
 
 Devices show all devices used by this user and the serial number of each device. Protocols show all protocols used by this user, the renew button, Answers and Logs of each protocol.
 
-
+A Log will count when the user join and click in the image of the question.
 
 **4.5 Protocols**
 
@@ -147,6 +147,8 @@ Categories: If a category is deleted, **all** protocols who are using this categ
 Users: If a user is tagged with Commercial box when created, a new session will be available for him on Library. On this new session, he needs to fulfill some videos to be prepared to be a seller of the system.
 
 If a user is not tagged with Active box when created or after edit, he will not be able to login on the system and the message "User are blocked, contact the admin." will be displayed.
+
+Answers and Logs panels can be accessed **only** by admin and super admin.
 
 ### 6. Releases
 ### 7. Next Steps
