@@ -21,6 +21,10 @@
 
 **4.4 Users**
 
+**4.4.1 New User**
+
+**4.4.2 Show (User)**
+
 **4.5 Protocols**
 
 **4.6 Library**
@@ -106,6 +110,22 @@ Delete button will open a alert box asking if you are sure you want to delete. I
 
 This tab will show all the users registered on the system. Will be showed Name, Email and phone of each user. Two other buttons are available: New user and Show.
 
+**4.4.1 New Users**
+
+Before the table where the users are registered, is available a button named New user where you can register a fresh new user, with Name, Last Name, Email, Phone, Role name, if it is commercial or not and a checkbox to set the user to active or inactive. 
+
+On this screen, another two buttons are available: Back to Category list and Save. Back to Category list will send you back to category list and Save button will register the new category on the system.
+
+**4.4.2 Show: **
+
+Show button will redirect you to a page where you will see all the user information's. Yet on this page, a drop down button is available on the top right corner, named Actions. That button has 3 options: Back, Edit and Delete.
+
+Back button will redirect you to the users list page.
+
+Edit button let you edit all the information about the user.
+
+Delete button will open a alert box asking if you are sure you want to delete. If click yes, the user will be deleted immediately, if click cancel, the alert box will be closed and you will see the Show screen again.
+
 **4.5 Protocols**
 
 ### 5. System Rules
@@ -115,6 +135,10 @@ Dashboard: Draft protocols are not counted in the Total Protocols card.
 Devices: If a device is deleted, **all** protocols who are using this device will be **deleted permanently** too.
 
 Categories: If a category is deleted, **all** protocols who are using this category will be **deleted permanently** too.
+
+Users: If a user is tagged with Commercial box when created, a new session will be available for him on Library. On this new session, he needs to fulfill some videos to be prepared to be a seller of the system.
+
+If a user is not tagged with Active box when created or after edit, he will not be able to login on the system and the message "User are blocked, contact the admin." will be displayed.
 
 ### 6. Releases
 ### 7. Next Steps
