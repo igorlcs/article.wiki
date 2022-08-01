@@ -118,13 +118,21 @@ On this screen, another two buttons are available: Back to Category list and Sav
 
 **4.4.2 Show:**
 
-Show button will redirect you to a page where you will see all the user information's. Yet on this page, a drop down button is available on the top right corner, named Actions. That button has 3 options: Back, Edit and Delete.
+Show button will redirect you to a page where you will see all the user information's. Yet on this page, a drop down button is available on the top right corner, named Actions. That button has 3 options: Back, Edit and Delete. 
 
 Back button will redirect you to the users list page.
 
 Edit button let you edit all the information about the user.
 
 Delete button will open a alert box asking if you are sure you want to delete. If click yes, the user will be deleted immediately, if click cancel, the alert box will be closed and you will see the Show screen again.
+
+Another button available is New Device, who let you add a device for this user.
+
+Two tables are displayed after Show User table: Devices and Protocols.
+
+Devices show all devices used by this user and the serial number of each device. Protocols show all protocols used by this user, the renew button, Answers and Logs of each protocol.
+
+
 
 **4.5 Protocols**
 
