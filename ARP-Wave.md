@@ -40,7 +40,7 @@
 
 ## 1. What is ARP Wave?
 
-ARP Wave is basically a system to manage a routine of exercises.  :grimacing:
+ARP Wave is a system to manage a routine of exercises.  :grimacing:
 
 ## 2. Technologies
 
@@ -60,9 +60,9 @@ Run `rails db:create` to create the project database.
 
 Run `rails db:migrate` to apply all Schema alterations.
 
-To use this project properly is necessary to replace the credential files inside the project. Ask for an administrator for the updated credential files, then go to the project folder **Config** > **Credentials** and replace the files. With the system console, run `EDITOR=nano rails credentials:edit --environment development` command to edit **YOUR** database information access (username and password).
+To use this project properly is necessary to replace the credential files inside the project. Ask for an administrator for the updated credential files, then go to the project folder **Config** > **Credentials** and replace the files. With the system console, run the `EDITOR=nano rails credentials:edit --environment development` command to edit **YOUR** database information access (username and password).
 
-On terminal, run `rails s` and in another terminal tab run `./bin/webpack-dev-server` and the system should be able to be used at any navigator with the link `http://localhost:3000/`. Another way to execute this project is by running `foreman start -f Procfile.dev`, then will not be necessary to use two different terminals.
+On the terminal, run `rails s` and in another terminal tab run `./bin/webpack-dev-server`; the system should be able to be used at any navigator with the link `http://localhost:3000/`. Another way to execute this project is by running `foreman start -f Procfile.dev`, then will not be necessary to use two different terminals.
 
 ## 4. System Resources
 
@@ -84,7 +84,7 @@ The Show button will redirect you to a page where you will see all the device in
 
 The Back button will redirect you to the device list page.
 
-The Edit button let you edit all the information about the device.
+The Edit button lets you edit all the information about the device.
 
 The Delete button will open an alert box asking if you are sure you want to delete. If you click yes, the device will be deleted immediately, if you click cancel, the alert box will be closed and you will see the Show screen again.
 
@@ -102,7 +102,7 @@ The Show button will redirect you to a page where you will see all the category 
 
 The Back button will redirect you to the category list page.
 
-The Edit button let you edit all the information about the category.
+The Edit button lets you edit all the information about the category.
 
 The Delete button will open an alert box asking if you are sure you want to delete. If you click yes, the category will be deleted immediately, if you click cancel, the alert box will be closed and you will see the Show screen again.
 
@@ -122,7 +122,7 @@ The Show button will redirect you to a page where you will see all the user info
 
 The Back button will redirect you to the user's list page.
 
-The Edit button let you edit all the information about the user.
+The Edit button lets you edit all the information about the user.
 
 The Delete button will open an alert box asking if you are sure you want to delete. If you click yes, the user will be deleted immediately, if you click cancel, the alert box will be closed and you will see the Show screen again.
 
@@ -144,7 +144,7 @@ Before the table where the protocols are registered, is available a button named
 
 On this screen, another two buttons are available: Back to Protocol list and Save. The Back to Protocol list will send you back to the protocol list and the Save button will register the new protocol on the system.
 
-
+The last table on this page is to show (if chosen or uploaded) the video of the new protocol.
 
 ### 5. System Rules
 
