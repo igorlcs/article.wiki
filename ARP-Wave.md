@@ -159,18 +159,31 @@ The clone button will make a clone of the protocol, changing only the name for <
 The Delete button will open an alert box asking if you are sure you want to delete. If you click yes, the protocol will be deleted immediately, if you click cancel, the alert box will be closed and you will see the Show screen again.
 
 new day button
+
 days table
+
 arrows button of each day
+
 new step button
+
 clone button
+
 show button
+
 edit button
+
 delete button
 
+
+
 new user button
+
 users table
+
 renew button - renew modal/page
+
 show answers button
+
 logs button
 
 ### 5. System Rules
