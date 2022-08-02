@@ -146,15 +146,42 @@ On this screen, another two buttons are available: Back to Protocol list and Sav
 
 The last table on this page is to show (if chosen or uploaded) the video of the new protocol.
 
+**4.5.2 Show:**
+
+The Show button will redirect you to a page where you will see all the protocol information. Yet on this page, a drop-down button is available on the top right corner, named Actions. That button has 4 options: Back, Edit, Clone, and Delete. 
+
+The Back button will redirect you to the protocol's list page.
+
+The Edit button lets you edit all the information about the protocol.
+
+The clone button will make a clone of the protocol, changing only the name for <u>YourProjectName</u>-CLONED for identification purposes only and the users registered on the original protocol will not be cloned.
+
+The Delete button will open an alert box asking if you are sure you want to delete. If you click yes, the protocol will be deleted immediately, if you click cancel, the alert box will be closed and you will see the Show screen again.
+
+new day button
+days table
+arrows button of each day
+new step button
+clone button
+show button
+edit button
+delete button
+
+new user button
+users table
+renew button - renew modal/page
+show answers button
+logs button
+
 ### 5. System Rules
 
-Dashboard: Draft protocols are not counted in the Total Protocols card.
+<u>Dashboard</u>: Draft protocols are not counted in the Total Protocols card.
 
-Devices: If a device is deleted, **all** protocols who are using this device will be **deleted permanently** too.
+<u>Devices</u>: If a device is deleted, **all** protocols who are using this device will be **deleted permanently** too.
 
-Categories: If a category is deleted, **all** protocols who are using this category will be **deleted permanently** too.
+<u>Categories</u>: If a category is deleted, **all** protocols who are using this category will be **deleted permanently** too.
 
-Users: If a user is tagged with a Commercial box when created, a new session will be available for him on Library. In this new session, he needs to fulfill some videos to be prepared to be a seller of the system.
+<u>Users</u>: If a user is tagged with a Commercial box when created, a new session will be available for him on Library. In this new session, he needs to fulfill some videos to be prepared to be a seller of the system.
 
 If a user is not tagged with the Active box when created or after editing, he will not be able to log in to the system and the message "User is blocked, contact the admin." will be displayed.
 
