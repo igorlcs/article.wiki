@@ -154,7 +154,7 @@ The Back button will redirect you to the protocol's list page.
 
 The Edit button lets you edit all the information about the protocol.
 
-The clone button will make a clone of the protocol, changing only the name for <u>YourProjectName</u>-CLONED for identification purposes only and the users registered on the original protocol will not be cloned.
+The clone button will make a clone of the protocol, changing only the name for _YourProjectName_-CLONED for identification purposes only and the users registered on the original protocol will not be cloned.
 
 The Delete button will open an alert box asking if you are sure you want to delete. If you click yes, the protocol will be deleted immediately, if you click cancel, the alert box will be closed and you will see the Show screen again.
 
