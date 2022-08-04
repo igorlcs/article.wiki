@@ -169,7 +169,11 @@ The New Step button is a button available on the side of each day too. By clicki
 
 The Clone button of the Day will work similarly to Protocol Clone, it will copy the day changing only the name to _DayName_ - cloned. 
 
-The Show button (which stays beside the clone button) will redirect you to a page where all information about the step is described. A table will be available, with all questions about the step. A button named New question will be available, which opens an modal, where you can put a Title, Subtitle, Question type, an Image, and a Video for this new quest. An important resource of this modal is the Add KeyShort button, which will use/quote the answer from another day in the middle of the text.
+The Show button (which stays beside the clone button) will redirect you to a page where all information about the step is described. On this page, you will see what day are you working on, and manage the steps. A table with the steps of the day will be shown, and 5 buttons will be available: Rules, Show, Edit, and delete for each step. Another button available is New Step, to create new steps for the day. Rules button will open a modal that shows all the rules of the step and there are 2 buttons available: New Step Rule to add a new rule and for each step on the list, will exist a Delete button. When clicking New Step Rule, the modal will expand and one by one 4 drop-down buttons will be shown when a previous field is chosen: first is Day, second is Step of rule, third is Question and the last is Option. To add the new Step Rule, click on Add button (which appears when the modal expands). To make the modal come back to normal size without closing it, just click on the red circle with a "-" signal on it.
+
+
+
+A table will be available, with all questions about the step. A button named New question will be available, which opens a modal, where you can put a Title, Subtitle, Question type, an Image, and a Video for this new quest. An important resource of this modal is the Add KeyShort button, which will use/quote the answer from another day in the middle of the text. 
 
 edit button
 
