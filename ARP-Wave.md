@@ -202,5 +202,5 @@ If a user is not tagged with the Active box when created or after editing, he wi
 
 Answers and Logs panels can be accessed **only** by admin and super admin.
 
-### 6. Releases
-### 7. Next Steps
+## 6. Releases
+## 7. Next Steps
