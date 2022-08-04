@@ -188,7 +188,7 @@ show answers button
 logs button
 
 
-### 5. System Rules
+## 5. System Rules
 
 <u>Dashboard</u>: Draft protocols are not counted in the Total Protocols card.
 
