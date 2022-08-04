@@ -158,13 +158,13 @@ The clone button will make a clone of the protocol, changing only the name for _
 
 The Delete button will open an alert box asking if you are sure you want to delete. If you click yes, the protocol will be deleted immediately, if you click cancel, the alert box will be closed and you will see the Show screen again.
 
-new day button
+The New day button will redirect you to a new page. On this page, you need to put a name for the new day. Two buttons are available: back and Save. The Back button will redirect you back to the Show Protocol page and Save will add the new day on the Days table.
 
-days table
+The Days table will show all the days registered on this protocol only.
 
-arrows button of each day
+On the side of each day, there is an up arrow button. By clicking this button, it is possible to reorder the protocol day order in the table.
 
-new step button
+New Step button is a button available on the side of each day too. By clicking this button, you will be redirected to New Step page. In this page, you need to put a Name and a Description obligatorily. An explanation about the new step is optional same as Image and Video. A button save is available to register the new step and the button Back to return to the Protocol page.
 
 clone button
 
