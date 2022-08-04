@@ -1,3 +1,5 @@
+
+***
 # ARP Wave Manual
 
 ## Summary
