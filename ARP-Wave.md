@@ -165,11 +165,11 @@ The Days table will show all the days registered on this protocol only.
 
 On the side of each day, there is an up arrow button. By clicking this button, it is possible to reorder the protocol day order in the table.
 
-New Step button is a button available on the side of each day too. By clicking this button, you will be redirected to New Step page. On this page, you need to put a Name and a Description obligatorily. An explanation about the new step is optional same as Image and Video. A button save is available to register the new step and the button Back to return to the Protocol page.
+The New Step button is a button available on the side of each day too. By clicking this button, you will be redirected to the New Step page. On this page, you need to put a Name and a Description obligatorily. An explanation about the new step is optional same as Image and Video. A button save is available to register the new step and the button Back to return to the Protocol page.
 
 The Clone button of the Day will work similarly to Protocol Clone, it will copy the day changing only the name to _DayName_ - cloned. 
 
-show button
+The Show button (which stays beside the clone button) will redirect you to a page where all information about the step is described. A table will be available, with all questions about the step. A button named New question will be available, which opens an modal, where you can put a Title, Subtitle, Question type, an Image, and a Video for this new quest. An important resource of this modal is the Add KeyShort button, which will use/quote the answer from another day in the middle of the text.
 
 edit button
 
