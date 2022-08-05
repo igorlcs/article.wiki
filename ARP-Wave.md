@@ -171,17 +171,13 @@ The Clone button of the Day will work similarly to Protocol Clone, it will copy 
 
 The Show button (which stays beside the clone button) will redirect you to a page where all information about the step is described. On this page, you will see what day are you working on, and manage the steps. A table with the steps of the day will be shown, and 5 buttons will be available: Rules, Show, Edit, and delete for each step. Another button available is New Step, to create new steps for the day. Rules button will open a modal that shows all the rules of the step and there are 2 buttons available: New Step Rule to add a new rule and for each step on the list, will exist a Delete button. When clicking New Step Rule, the modal will expand and one by one 4 drop-down buttons will be shown when a previous field is chosen: first is Day, second is Step of rule, third is Question and the last is Option. To add the new Step Rule, click on Add button (which appears when the modal expands). To make the modal come back to normal size without closing it, just click on the red circle with a "-" signal on it. Clicking on the New Question button will redirect you to a page where a table will be available, with all questions about the step. A button named New question will be available, which opens a modal, where you can put a Title, Subtitle, Question type, an Image, and a Video for this new quest. An important resource of this modal is the Add KeyShort button, which will use/quote the answer from another day in the middle of the text. 
 
+The Edit button will redirect you to another page, where the name of the day can be changed. 
 
+The delete button will delete de day and all information about this specific day. Before deleting it, a window will open asking if you really want to delete it, if you click yes, the day will be deleted if click Cancel the window will close without deleting it.
 
-edit button
+The New User button will open a modal to add a new user to this protocol. In this modal, will be available a drop-down button with all users registered on the system.
 
-delete button
-
-
-
-new user button
-
-users table
+The users table will show all users registered on this protocol. For each user of the table, will be available a button to renew the protocol date, Show Answers, Logs, and the expire date.
 
 renew button - renew modal/page
 
