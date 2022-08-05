@@ -181,10 +181,9 @@ The users table will show all users registered on this protocol. For each user o
 
 The Renew button will open a modal where you can change (renew) the protocol date. Another button named Update is available to apply the new date.
 
-The Show Answers button will show the Days, the Steps of each day, and the questions of each step.
+The Show Answers button will show the Days, the Steps of each day, and the questions of each step from each user of this protocol.
 
-logs button
-
+The logs button will show the name of the user, the day, the step, the action he did (if open the protocol, saw the image, or watch the video), and the date when he did it.
 
 ## 5. System Rules
 
