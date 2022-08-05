@@ -179,9 +179,9 @@ The New User button will open a modal to add a new user to this protocol. In thi
 
 The users table will show all users registered on this protocol. For each user of the table, will be available a button to renew the protocol date, Show Answers, Logs, and the expire date.
 
-renew button - renew modal/page
+The Renew button will open a modal where you can change (renew) the protocol date. Another button named Update is available to apply the new date.
 
-show answers button
+The Show Answers button will show the Days, the Steps of each day, and the questions of each step.
 
 logs button
 
