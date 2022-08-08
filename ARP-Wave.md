@@ -185,6 +185,14 @@ The Show Answers button will show the Days, the Steps of each day, and the quest
 
 The logs button will show the name of the user, the day, the step, the action he did (if open the protocol, saw the image, or watch the video), and the date when he did it.
 
+**4.6 Library**
+
+This tab will show all the videos and images registered on the system. Will be displayed Name ad Type. Two other buttons are available: New Media and Show.
+
+**4.6.1 New Media**
+
+Before the table where the videos and images are registered, a button named New Media is available where you can register a new media, with Name and Media Type. Three other buttons are available on this page: Choose file, to choose an image or video to be uploaded and registered, Back to library list, will return to media's list and the Save button to add the new media on library.
+
 
 ## 5. System Rules
 
