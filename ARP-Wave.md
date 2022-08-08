@@ -203,7 +203,9 @@ The Edit button lets you edit the name of the media.
 
 The Delete button will open an alert box asking if you are sure you want to delete. If you click yes, the media will be deleted immediately, if you click cancel, the alert box will be closed and you will see the Show screen again.
 
+**4.7 Payment**
 
+--
 
 ## 5. System Rules
 
