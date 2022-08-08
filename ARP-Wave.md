@@ -191,7 +191,18 @@ This tab will show all the videos and images registered on the system. Will be d
 
 **4.6.1 New Media**
 
-Before the table where the videos and images are registered, a button named New Media is available where you can register a new media, with Name and Media Type. Three other buttons are available on this page: Choose file, to choose an image or video to be uploaded and registered, Back to library list, will return to media's list and the Save button to add the new media on library.
+Before the table where the videos and images are registered, a button named New Media is available where you can register a new media, with Name and Media Type. Three other buttons are available on this page: Choose file, choose an image or video to be uploaded and registered, Back to library list, will return to media's list, and the Save button to add the new media on the library.
+
+**4.6.2 Show**
+
+The Show button will redirect you to a page where you will see all the media information. Yet on this page, a drop-down button is available on the top right corner, named Actions. That button has 3 options: Back, Edit and Delete. 
+
+The Back button will redirect you to the media list page.
+
+The Edit button lets you edit all the information about the media.
+
+The Delete button will open an alert box asking if you are sure you want to delete. If you click yes, the media will be deleted immediately, if you click cancel, the alert box will be closed and you will see the Show screen again.
+
 
 
 ## 5. System Rules
