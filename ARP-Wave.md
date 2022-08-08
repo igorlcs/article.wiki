@@ -185,6 +185,7 @@ The Show Answers button will show the Days, the Steps of each day, and the quest
 
 The logs button will show the name of the user, the day, the step, the action he did (if open the protocol, saw the image, or watch the video), and the date when he did it.
 
+
 ## 5. System Rules
 
 <u>Dashboard</u>: Draft protocols are not counted in the Total Protocols card.
