@@ -199,7 +199,7 @@ The Show button will redirect you to a page where you will see all the media inf
 
 The Back button will redirect you to the media list page.
 
-The Edit button lets you edit all the information about the media.
+The Edit button lets you edit the name of the media.
 
 The Delete button will open an alert box asking if you are sure you want to delete. If you click yes, the media will be deleted immediately, if you click cancel, the alert box will be closed and you will see the Show screen again.
 
