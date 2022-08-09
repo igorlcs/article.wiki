@@ -205,7 +205,7 @@ The Delete button will open an alert box asking if you are sure you want to dele
 
 **4.7 Payment**
 
-This tab will show all the information about payments on the system. Will be displayed the name of the user, when was paid, kid of service, Status, Amount, Summary, and the Show button for every payment.
+This tab will show all the information about payments on the system. Will be displayed the name of the user, when was paid, kind of service, Status, Amount, Summary, and the Show button for every payment.
 
 **4.7.1 Show**
 
@@ -217,6 +217,9 @@ The Edit button lets you edit Kind, Status, Amount, and Summary of the Payment.
 
 The Delete button will open an alert box asking if you are sure you want to delete. If you click yes, the payment will be deleted immediately, if you click cancel, the alert box will be closed and you will see the Show screen again.
 
+**4.8 Support**
+
+This tab will show all the information about support on the system. Will be displayed the name of the user, when was requested, the email, type of support, Status, Amount, Summary, and the Show button for every payment.
 
 ## 5. System Rules
 
