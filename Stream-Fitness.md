@@ -28,26 +28,6 @@ Mysql2 v0.5.3
 
 **4.6.1 Manage Account**
 
-**Settings**
-
-**Plan**
-
-**Staff Access**
-
-**Membership**
-
-**Schedule**
-
-**Members**
-
-**Playlist**
-
-**Reports**
-
-**Communication**
-
-**Store**
-
 **4.6.2 Create Competition**
 
 **4.6.3 Partner**
@@ -58,9 +38,25 @@ Mysql2 v0.5.3
 
 **4.6.6 Sign Out**
 
-**4.7**
+**4.7 Settings**
 
-**4.8**
+**4.8 Plan**
+
+**4.9 Staff Access**
+
+**4.10 Membership**
+
+**4.11 Schedule**
+
+**4.12 Members**
+
+**4.13 Playlist**
+
+**4.14 Reports**
+
+**4.15 Communication**
+
+**4.16 Store**
 
 ### 5. System Rules
 ### 6. Releases
