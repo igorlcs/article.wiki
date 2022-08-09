@@ -16,6 +16,20 @@ Mysql2 v0.5.3
 
 **4.1 Dashboard**
 
+**4.1.1 My Calendar**
+
+**4.1.2 Invites**
+
+**4.1.2 PRs**
+
+**4.1.3 Benchmarks**
+
+**4.1.4 Workouts**
+
+**4.1.5 Account**
+
+**4.1.6 Edit Profile**
+
 **4.2 Classes**
 
 **4.3 Channels**
