@@ -12,8 +12,6 @@ Mysql2 v0.5.3
 
 ### 3. Running Stream Fitness
 
-
-
 ### 4. System Resources
 
 **4.1 Dashboard**
@@ -29,6 +27,26 @@ Mysql2 v0.5.3
 **4.6 More**
 
 **4.6.1 Manage Account**
+
+**Settings**
+
+**Plan**
+
+**Staff Access**
+
+**Membership**
+
+**Schedule**
+
+**Members**
+
+**Playlist**
+
+**Reports**
+
+**Communication**
+
+**Store**
 
 **4.6.2 Create Competition**
 
