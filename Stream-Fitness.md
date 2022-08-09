@@ -40,9 +40,9 @@ Mysql2 v0.5.3
 
 **4.6.6 Sign Out**
 
-**4.7 **
+**4.7**
 
-**4.8 **
+**4.8**
 
 ### 5. System Rules
 ### 6. Releases
