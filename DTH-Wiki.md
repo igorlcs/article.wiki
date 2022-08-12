@@ -72,7 +72,7 @@ To use this project properly is necessary to replace the credential files inside
 
 On terminal, run `rails s` and in another terminal tab run `./bin/webpack-dev-server` and the system should be able to be used at any navigator with the link `http://localhost:3000/`. Another way to execute this project is running `foreman start -f Procfile.dev`, then will not be necessary use two different terminals.
 
-To make this project work properly with all it offers, be sure that you have Redis and Sidekiq running, otherwise, Podcasts page can (and probably will) break.
+:warning: To make this project work properly with all it offers, be sure that you have Redis and Sidekiq running, otherwise, Podcasts page can (and probably will) break.
 
 
 ## 4. System Resources
