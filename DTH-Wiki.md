@@ -60,17 +60,19 @@ Mysql2 v0.5.3
 
 ## 3. Running DTH
 
-First, is necessary to clone the project from main branch: `git clone git@github.com:sygnalgroup/dth-api.git`
+First, is necessary to clone the project from the main branch: `git clone git@github.com:sygnalgroup/dth-api.git`
 
-After clone, got to the project folder and run `bundle` and then `yarn` commands to install all gems of the project.
+After clone, go to the project folder and run `bundle` and then `yarn` commands to install all gems of the project.
 
 Run `rails db:create` to create the project database.
 
 Run `rails db:migrate` to apply all Schema alterations.
 
-To use this project properly, is necessary to replace the credential files inside the project. Ask for an administrator the updated credential files, then go to project folder **Config** > **Credentials** and replace the files. With system console, run `EDITOR=nano rails credentials:edit --environment development` command to edit **YOUR** database information access (username and password).
+To use this project properly is necessary to replace the credential files inside the project. Ask an administrator for the updated credential files, then go to the project folder **Config** > **Credentials** and replace the files. With the system console, run `EDITOR=nano rails credentials:edit --environment development` command to edit **YOUR** database information access (username and password).
 
 On terminal, run `rails s` and in another terminal tab run `./bin/webpack-dev-server` and the system should be able to be used at any navigator with the link `http://localhost:3000/`. Another way to execute this project is running `foreman start -f Procfile.dev`, then will not be necessary use two different terminals.
+
+To make this project work properly with all it offers, be sure that you have Redis and Sidekiq running, otherwise, Podcasts page can (and probably will) break.
 
 
 ## 4. System Resources
@@ -117,41 +119,41 @@ On this tab, will be possible edit all the information's registered when the eve
 
 Save button will save all the alterations made.
 
-Back to User list will take you back to previous page (User list).
+Back to User list will take you back to the previous page (User list).
 
 **4.3.2 Show**
 
-This button will open a screen who shows all event information's like when it was created, Title, Description, Start date, End date and Time zone of the event. Yet on this page, a New Registration button is available to add users on event. When click on it, a new window will show a list of users who can be registered by clicking on Add button.
+This button will open a screen that shows all event information like when it was created, Title, Description, Start date, End date, and Time zone of the event. Yet on this page, a New Registration button is available to add users to the event. When clicking on it, a new window will show a list of users who can be registered by clicking on Add button.
 
 **4.3.3 Delete**
 
-This button will delete the event. When click on it, a new window will show up, asking if you really want to delete the event, because this action is irreversible. After deleted, the event cannot be restored.
+This button will delete the event. When clicking on it, a new window will show up, asking if you really want to delete the event, because this action is irreversible. After being deleted, the event cannot be restored.
 
 **4.4 Groups tab:**
 
 This tab will show all groups created. A button named New Group is available to create a fresh new group. For each group listed, will be a button to Edit, Show and Delete the group.
 
-New Group button will show a page to put the Name of the group, if it is an active group (if you mark the checkbox, it will be active) and can be chosen a image for this group by clicking on Choose from Gallery button. Save button will save all information's and Back to group list will send you back to group list page.
+New Group button will show a page to put the Name of the group, if it is an active group (if you mark the checkbox, it will be active) and can be chosen image for this group by clicking on Choose from Gallery button. Save button will save all information and Back to group list will send you back to the group list page.
 
 **4.4.1 Edit tab:**
 
-On this tab, will be possible edit all the information's registered when the group was created.
+On this tab, it will be possible to edit all the information registered when the group was created.
 
 Save button will save all the alterations made.
 
-Back to group list will take you back to previous page (Group list). 
+Back to group list will take you back to the previous page (Group list). 
 
 **4.4.2 Show tab:**
 
-This button will open a screen who shows all event information's like ID, when it was created and the name of the group.
+This button will open a screen that shows all event information like an ID when it was created and the name of the group.
 
-Yet on this page, will be available a New user button to add new members for this group.
+Yet on this page, a New user button will be available to add new members to this group.
 
 Save button will save all the alterations made.
 
 Back to Group list will take you back to previous page (Show Group).
 
-Underneath the groups information's, you will see a list of the user who are inside this group. For each user is available a button to Delete the user of the group. When click it, a new window will show up, asking if you really want to delete the user, because this action is irreversible. You can add the user again after this action.
+Underneath the group information, you will see a list of the user who is inside this group. For each user is available a button to Delete the user of the group. When clicking it, a new window will show up, asking if you really want to delete the user, because this action is irreversible. You can add the user again after this action.
 
 **4.4.3 Delete tab:**
 
