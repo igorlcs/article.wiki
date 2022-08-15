@@ -14,7 +14,7 @@ Mysql2 v0.5.3
 
 First, is necessary to clone the API project from the main branch: `git clone git@bitbucket.org:stream-fitness/stream-api.git`
 
-After cloning, got to the project folder and run `bundle` and then `yarn` commands to install all gems of the project.
+After cloning, go to the project folder and run `bundle` and then `yarn` commands to install all gems of the project.
 
 Run `rails db:create` to create the project database.
 
@@ -26,11 +26,15 @@ When credentials were altered, run `rails s` command to start the project.
 
 This project work with another one made in React. To use the web functions, you will need to clone the Stream Web project: `git clone git@bitbucket.org:stream-fitness/stream-web.git`
 
-After cloning, got to the project folder and run `npm install` and then `npm start`. When `npm start` command is used after `rails s`, the console will ask you to use another port (like :3001) because :3000 is already in use by the API build, just press Y to use another one and the project will be available to test/work in the local link `localhost:3001`.
+After cloning, go to the project folder and run `npm install` and then `npm start`. When the `npm start` command is used after `rails s`, the console will ask you to use another port (like :3001) because :3000 is already in use by the API build, just press Y to use another one and the project will be available to test/work in the local link `localhost:3001`.
 
 ### 4. System Resources
 
 **4.1 Dashboard**
+
+This is one of the first screens of the system. Here you will see some general information about the profile logged. underneath it, will be available a bar that will be shown seven buttons: My Calendar, Invites, PRs, Benchmarks, Workouts, Account, and Edit Profile.
+
+Underneath this bar, will be available another bar with three buttons: on the left will be the button with the day before, in the middle a button with today's date, and on the right a button with the next day.
 
 **4.1.1 My Calendar**
 
