@@ -22,11 +22,11 @@ Run `rails db:migrate` to apply all Schema alterations.
 
 To use this project properly is necessary to replace the credential files inside the project. Ask for an administrator for the updated credential files, then go to the project folder **Config** > **Credentials** and replace the files. With the system console, run the `EDITOR=nano rails credentials:edit --environment development` command to edit **YOUR** database information access (username and password).
 
+When credentials were altered, run `rails s` command to start the project.
+
 This project work with another one made in React. To use the web functions, you will need to clone the Stream Web project: `git clone git@bitbucket.org:stream-fitness/stream-web.git`
 
-After cloning, got to the project folder and run `npm install` and then `npm start`.
-
-
+After cloning, got to the project folder and run `npm install` and then `npm start`. When `npm start` command is used after `rails s`, the console will ask you to use another port (like :3001) because :3000 is already in use by the API build, just press Y to use another one and the project will be available to test/work in the local link `localhost:3001`.
 
 ### 4. System Resources
 
