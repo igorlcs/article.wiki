@@ -32,7 +32,7 @@ After cloning, go to the project folder and run `npm install` and then `npm star
 
 **4.1 Dashboard**
 
-This is one of the first screens of the system. Here you will see some general information about the profile logged. underneath it, will be available a bar that will be shown seven buttons: My Calendar, Invites, PRs, Benchmarks, Workouts, Account, and Edit Profile.
+This is one of the first screens of the system. Here you will see some general information about the profile logged. Below it, a bar will be shown with seven buttons: My Calendar, Invites, PRs, Benchmarks, Workouts, Account, and Edit Profile.
 
 **4.1.1 My Calendar**
 
@@ -41,6 +41,8 @@ This bar will be available with three buttons: on the left will be the button wi
 Underneath this bar, will be shown a table with all classes available. If no classes were registered, a message "No classes for the selected day." will appear.
 
 **4.1.2 Invites**
+
+On this tab will be shown all invites made by the gym owner and/or coaches.
 
 **4.1.2 PRs**
 
