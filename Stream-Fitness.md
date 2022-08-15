@@ -42,7 +42,7 @@ Underneath this bar, will be shown a table with all classes available. If no cla
 
 **4.1.2 Invites**
 
-On this tab will be shown all invites made by the gym owner and/or coaches.
+On this tab will be shown all invites made by the gym owner and/or coaches for workouts.
 
 **4.1.2 PRs**
 
