@@ -34,9 +34,11 @@ After cloning, go to the project folder and run `npm install` and then `npm star
 
 This is one of the first screens of the system. Here you will see some general information about the profile logged. underneath it, will be available a bar that will be shown seven buttons: My Calendar, Invites, PRs, Benchmarks, Workouts, Account, and Edit Profile.
 
-Underneath this bar, will be available another bar with three buttons: on the left will be the button with the day before, in the middle a button with today's date, and on the right a button with the next day.
-
 **4.1.1 My Calendar**
+
+This bar will be available with three buttons: on the left will be the button with the day before, in the middle a button with today's date, and on the right a button with the next day.
+
+Underneath this bar, will be shown a table with all classes available. If no classes were registered, a message "No classes for the selected day." will appear.
 
 **4.1.2 Invites**
 
