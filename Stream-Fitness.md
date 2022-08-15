@@ -12,6 +12,22 @@ Mysql2 v0.5.3
 
 ### 3. Running Stream Fitness
 
+First, is necessary to clone the API project from the main branch: `git clone git@bitbucket.org:stream-fitness/stream-api.git`
+
+After cloning, got to the project folder and run `bundle` and then `yarn` commands to install all gems of the project.
+
+Run `rails db:create` to create the project database.
+
+Run `rails db:migrate` to apply all Schema alterations.
+
+To use this project properly is necessary to replace the credential files inside the project. Ask for an administrator for the updated credential files, then go to the project folder **Config** > **Credentials** and replace the files. With the system console, run the `EDITOR=nano rails credentials:edit --environment development` command to edit **YOUR** database information access (username and password).
+
+This project work with another one made in React. To use the web functions, you will need to clone the Stream Web project: `git clone git@bitbucket.org:stream-fitness/stream-web.git`
+
+After cloning, got to the project folder and run `npm install` and then `npm start`.
+
+
+
 ### 4. System Resources
 
 **4.1 Dashboard**
