@@ -1,4 +1,4 @@
-# DTH Manual
+# Stream Fitness Manual
 
 ## Summary
 ### 1. What is Stream Fitness?
