@@ -52,7 +52,7 @@ On this tab will be shown all invites made by the gym owner and/or coaches for w
 
 **4.1.5 Account**
 
-On this tab, will be available some clickable buttons to show the account information.
+On this tab, will be available some clickable buttons show the account information.
 
 Payment methods: will show all your credit cards.
 
@@ -61,6 +61,10 @@ Active memberships: will show all membership subscriptions and their status.
 Children: ??
 
 Payments: Will show all payment history, including memberships, plan renews, values about partners, and competitions.
+
+Favorites: Will show all channels that were favorited by the user.
+
+Playlists: Show the playlists that were bought.
 
 **4.1.6 Edit Profile**
 
