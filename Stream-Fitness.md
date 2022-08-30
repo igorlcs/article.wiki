@@ -26,7 +26,7 @@ When credentials were altered, run `rails s` command to start the project.
 
 This project work with another one made in React. To use the web functions, you will need to clone the Stream Web project: `git clone git@bitbucket.org:stream-fitness/stream-web.git`
 
-After cloning, go to the project folder and run `npm install` and then `npm start`. When the `npm start` command is used after `rails s`, the console will ask you to use another port (like :3001) because :3000 is already in use by the API build, just press Y to use another one and the project will be available to test/work in the local link `localhost:3001`.
+After cloning, download and install Redis and ElasticSearch services then go to the project folder, run `npm install` and then `npm start`. When the `npm start` command is used after `rails s`, the console will ask you to use another port (like :3001) because :3000 is already in use by the API build, just press Y to use another one and the project will be available to test/work in the local link `localhost:3001`.
 
 ### 4. System Resources
 
