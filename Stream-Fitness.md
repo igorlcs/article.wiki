@@ -46,6 +46,8 @@ On this tab will be shown all invites made by the gym owner and/or coaches for w
 
 **4.1.2 PRs**
 
+This tab will be used to save Personal Records of determined exercises chosen by the user on the list.
+
 **4.1.3 Benchmarks**
 
 **4.1.4 Workouts**
