@@ -74,6 +74,8 @@ Playlists: Show the playlists that were bought.
 
 **4.1.6 Edit Profile**
 
+On this tab, you can edit all your personal information and links.
+
 **4.2 Classes**
 
 **4.3 Channels**
