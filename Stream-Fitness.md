@@ -60,7 +60,7 @@ Payment methods: will show all your credit cards.
 
 Active memberships: will show all membership subscriptions and their status.
 
-Children: ??
+Children: will let you add your children to execute exercises.
 
 Payments: Will show all payment history, including memberships, plan renews, values about partners, and competitions.
 
