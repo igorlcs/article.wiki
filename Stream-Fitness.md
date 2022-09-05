@@ -78,6 +78,10 @@ On this tab, you can edit all your personal information and links.
 
 **4.2 Classes**
 
+On this tab, you will see the filter of the upcoming, recent, and registered streams available.
+
+4.2.1 Filters
+
 **4.3 Channels**
 
 **4.4 Coaches**
