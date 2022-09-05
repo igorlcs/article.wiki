@@ -50,7 +50,11 @@ This tab will be used to save Personal Records of determined exercises chosen by
 
 **4.1.3 Benchmarks**
 
+This tab will let you save more than one kind of exercise (with one session) and make a graphic to observe performance.
+
 **4.1.4 Workouts**
+
+This tab will let you save one kind of exercise (with more than one session) 
 
 **4.1.5 Account**
 
@@ -64,7 +68,7 @@ Children: will let you add your children to execute exercises.
 
 Payments: Will show all payment history, including memberships, plan renews, values about partners, and competitions.
 
-Favorites: Will show all channels that were favorited by the user.
+Favorites: Will show all channels that the user favorited.
 
 Playlists: Show the playlists that were bought.
 
