@@ -78,7 +78,7 @@ On this tab, you can edit all your personal information and links.
 
 **4.2 Classes**
 
-On this tab, you will see the filter of the upcoming, recent, and registered streams available.
+On this tab, you will see the filter of the upcoming, recent, and registered streams available. Each one of these sessions has a button named "See All", which is to show all streams of the session.
 
 **4.2.1 Filters**
 
