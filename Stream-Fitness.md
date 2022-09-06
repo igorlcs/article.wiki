@@ -80,7 +80,18 @@ On this tab, you can edit all your personal information and links.
 
 On this tab, you will see the filter of the upcoming, recent, and registered streams available.
 
-4.2.1 Filters
+**4.2.1 Filters**
+
+The filter button allows you to select streams by: 
+
+* Range Date (All, This Week, Next Week, and This Month)
+* Languages (All, Arabic, Austrian, Bulgarian, Danish, Dutch, English, French, German, Greek, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Latvian, Mandarin, Norwegian, Polish, Portuguese, Romanian, Russian, Slovak, Spanish, Swahili, Swedish and Ukrainian)
+* Duration (All, 15 min, 20 min, 30 min, 45 min, 1 hour, 1 1/2 hours, and 2 hours)
+* Type (All, CrossFit, Weight Lifting, Power Lifting, Olympic Lifting, HIIT, Personal Training, Yoga, Mobility, Kids Fitness, Adaptive Fitness, PiYo, Pilates, Barre, Martial Arts, Cardio, and Boxing)
+* Age (All, 12 & Under, 13 - 17 Teens, 18 - 39 Adult, 40 - 60 Masters, and 60+ Legends)
+* Intensity (All, Low, Moderate, Hight, and Varied)
+* Equipment (All, Required, Optional, and Not Needed)
+* Difficulty (All, Beginner, Moderate, Advanced, and All Levels)
 
 **4.3 Channels**
 
