@@ -103,9 +103,11 @@ On this tab, will be available first the featured coaches. A button named "See a
 
 **4.5 Competitions**
 
-This tab will show two boxes: Current and Recents. The tab current will show all competitions that are currently running. Recents box shows a list with all the competitions that are currently ended. Above the competitions list box, you will see a search box, where you can find competitions by name.
+This tab will show two boxes: Current and Recents. The tab current will show all competitions that are currently running. Recents box shows a list of all the competitions that are currently ended. Above the competitions list box, you will see a search box, where you can find competitions by name.
 
 **4.6 More**
+
+The "More" button will open a sidebar on the right side of the system with a whole range of options, but most of them are just for administrators.
 
 **4.6.1 Manage Account**
 
