@@ -115,7 +115,7 @@ This tab will open a modal named "My Channels" where you will choose what channe
 
 Admin: Manage Account, Create Competition, Partner, Edit Profile, Admin, and Sign out.
 
-Coach: Create Channel, Create Competition, Edit Profile, and Sign Out.
+Coach: Manage Account, Create Channel, Create Competition, Edit Profile, and Sign Out.
 
 Athlete: Edit Profile, and Sign Out.
 
