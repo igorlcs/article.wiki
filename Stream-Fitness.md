@@ -119,7 +119,7 @@ Coach: Create Channel, Create Competition, Edit Profile, and Sign Out.
 
 Athlete: Edit Profile, and Sign Out.
 
-**4.6.2 Create Channel**
+**4.6.2 Create Channel** _(Only for Coach)_
 
 **4.6.3 Create Competition**
 
