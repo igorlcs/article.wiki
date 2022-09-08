@@ -111,7 +111,11 @@ The "More" button will open a sidebar on the right side of the system with a who
 
 **4.6.1 Manage Account**
 
-This tab will open a modal named "My Channels" where you will choose what channel will be edited. Three things will be available on this modal: search box, Create Channel Button, and "Manage" button at the side of each channel of which you are the administrator or coach.
+This tab will open a modal named "My Channels" where you will choose what channel will be edited. Three things will be available on this modal: search box, Create Channel Button, and "Manage" button at the side of each channel of which you are the administrator or coach. Depending on what role you have, more or fewer menu tabs will be displayed, following this rule:
+
+Admin: Manage Account, Create Competition, Partner, Edit Profile, Admin, and Sign out.
+Coach: Create Channel, Create Competition, Edit Profile, and Sign Out.
+Athlete: Edit Profile, and Sign Out.
 
 **4.6.2 Create Competition**
 
