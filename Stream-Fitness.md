@@ -99,11 +99,11 @@ On this tab, will be available first the featured channels. A button named "See 
 
 **4.4 Coaches**
 
-On this tab, will be available first the featured coach's. A button named "See all" will expand the tab, showing all the coach's. Above the coachs list box, you will see a search box, where you can find coach's by name.
+On this tab, will be available first the featured coaches. A button named "See all" will expand the tab, showing all the coaches. Above the coaches list box, you will see a search box, where you can find coaches by name.
 
 **4.5 Competitions**
 
-
+This tab will show two boxes: Current and Recents. The tab current will show all competitions that are currently running. Recents box shows a list with all the competitions that are currently ended. Above the competitions list box, you will see a search box, where you can find competitions by name.
 
 **4.6 More**
 
