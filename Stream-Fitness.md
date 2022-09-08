@@ -95,9 +95,15 @@ The filter button allows you to select streams by:
 
 **4.3 Channels**
 
+On this tab, will be available first the featured channels. A button named "See all" will expand the tab, showing all the channels. Above the channels list box, you will see a search box, where you can find channels by name.
+
 **4.4 Coaches**
 
+On this tab, will be available first the featured coach's. A button named "See all" will expand the tab, showing all the coach's. Above the coachs list box, you will see a search box, where you can find coach's by name.
+
 **4.5 Competitions**
+
+
 
 **4.6 More**
 
