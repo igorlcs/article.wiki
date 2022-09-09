@@ -131,6 +131,8 @@ Two background images for the channel can be uploaded, and the color buttons and
 
 **4.6.3 Create Competition**
 
+Every competition will be linked to a channel, then the first thing on this tab will be to choose of what channel this competition is. Then the name, description, start date, start time, end date, and end time. 
+
 **4.6.4 Partner**
 
 **4.6.5 Edit Profile**
