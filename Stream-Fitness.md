@@ -123,6 +123,10 @@ Athlete: Edit Profile, and Sign Out.
 
 This lateral menu will be shown only when a coach doesn't have access to more than one channel, otherwise, the side menu will display the "Manage Account" option and it will be shown as a button "+ Create Channel" inside the "My Channels" modal.
 
+On this New Channel page, you will create a fresh new channel with the following information:
+
+Channel Name, Description, Instagram, Contact Email, Country, State/Province, City, and Physical locations if the gym has a physical place - Name, Street, Street 2 (if more than 1 place), City, State/Province, Postal Code, and if it is Active (Yes or No radio button). Options videos from Youtube or Vimeo can be posted too, like a preview to show for either a coach or an athlete, that they are required to watch before being able to register for their first class.
+
 
 
 **4.6.3 Create Competition**
