@@ -121,6 +121,10 @@ Athlete: Edit Profile, and Sign Out.
 
 **4.6.2 Create Channel** _(Only for Coach)_
 
+This lateral menu will be shown only when a coach doesn't have access to more than one channel, otherwise, the side menu will display the "Manage Account" option and it will be shown as a button "+ Create Channel" inside the "My Channels" modal.
+
+
+
 **4.6.3 Create Competition**
 
 **4.6.4 Partner**
