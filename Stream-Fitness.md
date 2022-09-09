@@ -127,7 +127,7 @@ On this New Channel page, you will create a fresh new channel with the following
 
 Channel Name, Description, Instagram, Contact Email, Country, State/Province, City, and Physical locations if the gym has a physical place - Name, Street, Street 2 (if more than 1 place), City, State/Province, Postal Code, and if it is Active (Yes or No radio button). Options videos from Youtube or Vimeo can be posted too, like a preview to show for either a coach or an athlete, that they are required to watch before being able to register for their first class.
 
-
+Two background images for the channel can be uploaded, and the color buttons and font can be chosen too. Bellow it, can be set (until 6) pre-defined categories to indicate the subject of the channel. Languages can be chosen too right below. After this, with boolean buttons will be set if the channel will be hidden from the public, if will accept payments or not, and if will charge a fee in case there is a pause on membership. And the last option is a box to set a swag link, in case the gym wants to sell something will be shown the link.
 
 **4.6.3 Create Competition**
 
