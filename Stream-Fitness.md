@@ -136,13 +136,27 @@ Every competition will be linked to a channel, then the first thing on this tab 
 In Competition Settings, can be chosen: 
 
 Location - online or in-person, or both;
+
 Event type - competitor or team;
+
 Heats - yes or no;
+
 Visibility - public or private;
+
 Release videos - after the event end or immediately;
+
 Require Equipment Verification - yes or no;
-How the leaderboard will be organized - High Score Winsor Low Score Wins;
+
+How the leaderboard will be organized - High Score Wins or Low Score Wins;
+
 Cost Person - the value for each person in the competition (?)
+
+Donations - yes or no;
+
+Multiple Divisions - yes or no;
+
+Affiliate gym leaderboard - yes or no;
+
 
 
 **4.6.4 Partner**
