@@ -157,7 +157,11 @@ Multiple Divisions - yes or no;
 
 Affiliate gym leaderboard - yes or no;
 
+Can be chosen the color of the competition layout (buttons and font accent) and you can upload a background image, like the channel.
 
+Can be chosen judges for the competition - **any** person can be chosen for this function.
+
+Early Record Access will let the selected users record anything before the event starts.
 
 **4.6.4 Partner**
 
