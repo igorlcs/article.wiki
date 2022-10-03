@@ -183,11 +183,11 @@ Contact phone;
 
 Shipping email;
 
-Active; (checkbox)
+Active; (This checkbox will define if the **whole partner** is active or not)
 
-Stream Amount; (% or $ radio button)
+Stream Amount; (% or $ radio button) This value is how much % or $ will be sent to the Stream Fitness platform.
 
-Gym Amount; (% or $ radio button)
+Gym Amount; (% or $ radio button) This value is how much % or $ will be sent to the channel/gym linked.
 
 Details; (A text field to say something specific about the partnership)
 
