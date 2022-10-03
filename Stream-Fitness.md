@@ -165,6 +165,32 @@ Early Record Access will let the selected users record anything before the event
 
 **4.6.4 Partner**
 
+This tab will add a partnership with a gym.
+
+The first thing you will see on this page is a red button with a "+" symbol to add a new partner. When this button is pressed, a new modal will open to add the new partner with the following fields:
+
+Select an Image;
+
+Partner Name;
+
+Company Address;
+
+Company name;
+
+Contact email;
+
+Contact phone;
+
+Shipping email;
+
+Active; (checkbox)
+
+Stream Amount; (% or $ radio button)
+
+Gym Amount; (% or $ radio button)
+
+Details; (A text field to say something specific about the partnership)
+
 **4.6.5 Edit Profile**
 
 **4.6.6 Admin**
