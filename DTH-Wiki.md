@@ -97,15 +97,15 @@ At the end of this page, two buttons are available: Save and Back to User list.
 
 Save button will save all the alterations made.
 
-Back to User list will take you back to previous page (User list).
+Back to User list will take you back to the previous page (User list).
 
 **4.2.1 Show**
 
-This button will open a screen who shows all user information's like Name, Email, Coach, Phone, Business Name, Instagram, TikTok, Street, City, State, Zip code, number of Following and Followers. If the User is a Coach, will be available a button to add New Students for him, and if the user is a Student, will be available a button do add New Coaches.
+This button will open a screen that shows all user information like Name, Email, Coach, Phone, Business Name, Instagram, TikTok, Street, City, State, Zip code, number of Following, and Followers. If the User is a Coach, will be available a button to add New Students for him, and if the user is a Student, will be available a button to add New Coaches.
 
 **4.2.2 Delete**
 
-_TBD_
+
 
 **4.3 Events tab:**
 
@@ -115,11 +115,11 @@ Will be available too a button named New event, to create a fresh new event.
 
 **4.3.1 Edit**
 
-On this tab, will be possible edit all the information's registered when the event was created.
+On this tab, will be possible to edit all the information registered when the event was created.
 
-Save button will save all the alterations made.
+The save button will save all the alterations made.
 
-Back to User list will take you back to the previous page (User list).
+The back to User list will take you back to the previous page (User list).
 
 **4.3.2 Show**
 
