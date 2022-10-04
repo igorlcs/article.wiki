@@ -16,13 +16,15 @@
 
 **4.2.3 Delete**
 
-**4.3 Events**
+**4.3 Live**
 
 **4.3.1 Edit**
 
 **4.3.2 Show**
 
 **4.3.3 Delete**
+
+**4.4 Events**
 
 **4.4 Groups**
 
