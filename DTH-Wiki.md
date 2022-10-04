@@ -105,7 +105,7 @@ This button will open a screen that shows all user information like Name, Email,
 
 **4.2.2 Delete**
 
-
+This button will delete the user. When clicking on it, a new window will show up, asking if you really want to delete the user, because this action is irreversible. After being deleted, the user cannot be restored.
 
 **4.3 Events tab:**
 
