@@ -191,6 +191,8 @@ Gym Amount; (% or $ radio button) This value is how much % or $ will be sent to 
 
 Details; (A text field to say something specific about the partnership)
 
+Is important to say, that after creating a partnership, 2 buttons will be available on side of each one of them: a "V" and a pencil. By clicking on "V", all the alterations made on the bar under the partner list (Info, Store, Library, Programs, and Reports), will be done ONLY for this channel.
+
 **4.6.5 Edit Profile**
 
 **4.6.6 Admin**
