@@ -211,6 +211,8 @@ Is important to say, that after creating a partnership, 2 buttons will be availa
  
  <u>Clone Week:</u> The same function of the class channel, will clone the week.
 
+**Reports:** This tab will show all transactions made inside the partner area, and if the linked channel sell any partner item, that value will be shown on this report too.
+
 **4.6.5 Edit Profile**
 
 **4.6.6 Admin**
