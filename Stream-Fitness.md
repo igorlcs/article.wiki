@@ -193,6 +193,20 @@ Details; (A text field to say something specific about the partnership)
 
 Is important to say, that after creating a partnership, 2 buttons will be available on side of each one of them: a "V" and a pencil. By clicking on "V", all the alterations made on the bar under the partner list (Info, Store, Library, Programs, and Reports), will be done ONLY for this channel.
 
+Info: This tab will show all info from the selected partner on the left side, and stripe info on the right.
+
+Store: This tab is where can be added new categories, discount codes, will be added and listed products to sell.
+
+Library: This tab will show all the movements to create a program.
+
+Programs: This tab has resources to be used.
+ 
+ Add Program: Add a fresh new program, like a class.
+ Channel: This button will show what channels are linked with the program.
+ Add Workout: It will open a modal (like in the class channel) to create the whole workout for the program.
+ Pencil: To edit the program.
+ Clone Week: The same function of the class channel, will clone the week.
+
 **4.6.5 Edit Profile**
 
 **4.6.6 Admin**
