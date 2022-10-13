@@ -211,7 +211,7 @@ Is important to say, that after creating a partnership, 2 buttons will be availa
  
  <u>Clone Week:</u> The same function of the class channel, will clone the week.
 
-**Reports:** This tab will show all transactions made inside the partner area, and if the linked channel sells any partner item, that value will be shown on this report too.
+**Reports:** This tab will show all transactions made inside the partner area, and if the linked channel sells any partner item, that value will also be shown on this report.
 
 **4.6.5 Edit Profile**
 
@@ -223,7 +223,19 @@ This tab has some options inside: Text Service, Benchmarks, Personal Records, an
 
 Text Service: 
 
-Send Message box has a dropdown button named "From", which is pulled from Twilio
+Send Message box has a dropdown button named "From", which is pulled from Twilio and can't be edited on Stream Fitness. Can be chosen if the message will be sent by SMS, Email, or Push Notification. Underneath these radio buttons, exist a message field, where you can type the message and use some key shorts too. Yet on the Send Message box, an image can be uploaded.
+
+Stream Users
+
+That box shows  ALL the users of the system, separated by region: US users (specifically) and World Users.
+
+Message Lists
+
+This box is more "flexible" than others before. It's possible to create lists manually with the users you want and edit them anytime.
+
+Sent Messages
+
+This table will show the status of the messages sent. Column Text shows the message, Date shows the date and hour when the message was sent, status - Sent (green) or Queued (dark grey), the green people icon shows the number of people who received the message, the red people icon shows who did not receive the message, and the red button will export the list of the contacts of the message.
 
 **4.6.7 Sign Out**
 
