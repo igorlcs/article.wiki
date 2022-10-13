@@ -211,11 +211,19 @@ Is important to say, that after creating a partnership, 2 buttons will be availa
  
  <u>Clone Week:</u> The same function of the class channel, will clone the week.
 
-**Reports:** This tab will show all transactions made inside the partner area, and if the linked channel sell any partner item, that value will be shown on this report too.
+**Reports:** This tab will show all transactions made inside the partner area, and if the linked channel sells any partner item, that value will be shown on this report too.
 
 **4.6.5 Edit Profile**
 
+This tab is **EXACTLY** the same screen from the dashboard, but in another place to access.
+
 **4.6.6 Admin**
+
+This tab has some options inside: Text Service, Benchmarks, Personal Records, and Reports.
+
+Text Service: 
+
+Send Message box has a dropdown button named "From", which is pulled from Twilio
 
 **4.6.7 Sign Out**
 
