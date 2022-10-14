@@ -237,6 +237,22 @@ Sent Messages
 
 This table will show the status of the messages sent. Column Text shows the message, Date shows the date and hour when the message was sent, status - Sent (green) or Queued (dark grey), the green people icon shows the number of people who received the message, the red people icon shows who did not receive the message, and the red button will export the list of the contacts of the message.
 
+Message Replies
+
+This table shows the whole replied message in the Body column, the Date and time, the Name of the user, the phone, and the Reply and Stop buttons.
+
+Benchmarks
+
+On this tab, an Administrator can create a benchmark for an individual user. 
+
+Personal Records
+
+On this tab, an Administrator can create a personal record for an individual user. 
+
+Reports
+
+this is a tab to show any report from a gym of the system. 
+
 **4.6.7 Sign Out**
 
 **4.7 Settings**
