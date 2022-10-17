@@ -221,37 +221,21 @@ This tab is **EXACTLY** the same screen from the dashboard, but in another place
 
 This tab has some options inside: Text Service, Benchmarks, Personal Records, and Reports.
 
-Text Service: 
+<u>Text Service:</u> Send Message box has a dropdown button named "From", which is pulled from Twilio and can't be edited on Stream Fitness. Can be chosen if the message will be sent by SMS, Email, or Push Notification. Underneath these radio buttons, exist a message field, where you can type the message and use some key shorts too. Yet on the Send Message box, an image can be uploaded.
 
-Send Message box has a dropdown button named "From", which is pulled from Twilio and can't be edited on Stream Fitness. Can be chosen if the message will be sent by SMS, Email, or Push Notification. Underneath these radio buttons, exist a message field, where you can type the message and use some key shorts too. Yet on the Send Message box, an image can be uploaded.
+<u>Stream Users:</u> That box shows  ALL the users of the system, separated by region: US users (specifically) and World Users.
 
-Stream Users
+<u>Message Lists:</u> This box is more "flexible" than others before. It's possible to create lists manually with the users you want and edit them anytime.
 
-That box shows  ALL the users of the system, separated by region: US users (specifically) and World Users.
+<u>Sent Messages:</u> This table will show the status of the messages sent. Column Text shows the message, Date shows the date and hour when the message was sent, status - Sent (green) or Queued (dark grey), the green people icon shows the number of people who received the message, the red people icon shows who did not receive the message, and the red button will export the list of the contacts of the message.
 
-Message Lists
+<u>Message Replies:</u> This table shows the whole replied message in the Body column, the Date and time, the Name of the user, the phone, and the Reply and Stop buttons.
 
-This box is more "flexible" than others before. It's possible to create lists manually with the users you want and edit them anytime.
+<u>Benchmarks:</u> On this tab, an Administrator can create a benchmark for an individual user. 
 
-Sent Messages
+<u>Personal Records:</u> On this tab, an Administrator can create a personal record for an individual user. 
 
-This table will show the status of the messages sent. Column Text shows the message, Date shows the date and hour when the message was sent, status - Sent (green) or Queued (dark grey), the green people icon shows the number of people who received the message, the red people icon shows who did not receive the message, and the red button will export the list of the contacts of the message.
-
-Message Replies
-
-This table shows the whole replied message in the Body column, the Date and time, the Name of the user, the phone, and the Reply and Stop buttons.
-
-Benchmarks
-
-On this tab, an Administrator can create a benchmark for an individual user. 
-
-Personal Records
-
-On this tab, an Administrator can create a personal record for an individual user. 
-
-Reports
-
-this is a tab to show any report from a gym of the system. 
+<u>Reports:</u> this is a tab to show any report from a gym of the system. 
 
 **4.6.7 Sign Out**
 
