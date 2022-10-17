@@ -275,7 +275,9 @@ Renew on 1st: Yes or No;
 
 Expires in: No Expiration, Day, Week, Month, Year;
 
-Limit use: Per Renewal Frequency, Per Week, Per Month. (_Each one of these options will open different fields to choose the number of specific frequency_)
+Limit use: Per Renewal Frequency, Per Week, Per Month. (_Each one of these options will open different fields to choose the number of specific frequencies)
+
+Yet on this menu, is possible to add manually and see memberships. Will be available a button to add the memberships and a table showing all the memberships of the channel. On the membership table, will be shown the Title, a copy link button of the membership (for instant sharing), the period, price, the limit of uses (if that was defined), edit, active, viable, and the coupons.
 
 **4.11 Schedule**
 
