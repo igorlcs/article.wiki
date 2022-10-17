@@ -239,9 +239,15 @@ This tab has some options inside: Text Service, Benchmarks, Personal Records, an
 
 **4.6.7 Sign Out**
 
+This tab will log you out of the system.
+
 **4.7 Settings**
 
+This tab can be accessed after clicking on the "Manage" button inside the left modal of the tab Manage account. Here you can edit all information on the channel.
+
 **4.8 Plan**
+
+On this tab, you can see and add the gym plan, payment methods, and keys. This tab shows too Gym Management, which is the total value of the plan + the keys.
 
 **4.9 Staff Access**
 
