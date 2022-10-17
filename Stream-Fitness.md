@@ -247,13 +247,35 @@ This tab can be accessed after clicking on the "Manage" button inside the left m
 
 **4.8 Plan**
 
-On this tab, you can see and add the gym plan, payment methods, and keys. This tab shows too Gym Management, which is the total value of the plan + the keys.
+On this tab, you can see and add the gym plan, payment methods, and keys. This tab shows too Gym Management, which is the total value of the plan + the keys and renewal date.
 
 **4.9 Staff Access**
 
-On this tab, the admin can invite and edit other people to be staff members.
+On this tab, the admin can invite and edit other people to be staff members between a Coach, Head Coach, Admin/Coach, and Admin.
 
 **4.10 Membership**
+
+Here is possible to create and edit the memberships of the channel. The first thing you can do is define the title, and description, if the plan will offer a special price for the first payment, if it will charge a tax amount, and the value of the membership and each tax. Underneath the membership creation, a menu for the upload of contracts will be available. 
+
+On the right side, will be available some managing options.
+
+Visible: Yes or No;
+
+Renewable: Yes or No;
+
+Allow cancel: Yes or No;
+
+Limit 1 per user: Yes or No;
+
+Renewal increment: Day, Week, Month, Year;
+
+Renews every Month: Choose the number;
+
+Renew on 1st: Yes or No;
+
+Expires in: No Expiration, Day, Week, Month, Year;
+
+Limit use: Per Renewal Frequency, Per Week, Per Month. (_Each one of these options will open different fields to choose the number of specific frequency_)
 
 **4.11 Schedule**
 
