@@ -251,6 +251,8 @@ On this tab, you can see and add the gym plan, payment methods, and keys. This t
 
 **4.9 Staff Access**
 
+On this tab, the admin can invite and edit other people to be staff members.
+
 **4.10 Membership**
 
 **4.11 Schedule**
