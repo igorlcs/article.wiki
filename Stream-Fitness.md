@@ -281,6 +281,8 @@ Yet on this menu, is possible to add manually and see memberships. Will be avail
 
 **4.11 Schedule**
 
+On this tab, the first thing you will see is the recurring schedules, which can be deleted or extended the schedule. Will be shown other information like frequency, auto-renew, upcoming, and recorded. Other two buttons are available: Clone week and +Class. Underneath will be shown a table with the schedule.
+
 **4.12 Members**
 
 **4.13 Playlist**
