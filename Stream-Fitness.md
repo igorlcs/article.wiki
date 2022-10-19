@@ -291,7 +291,7 @@ This tab is where you can create and edit all templates for the channel. This te
 
 **4.11.3 Programs**
 
-
+This tab is where the Programs will be adding and/or buying the programs previously created in the partner area.
 
 **4.12 Members**
 
