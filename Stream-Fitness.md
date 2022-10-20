@@ -302,11 +302,15 @@ This tab will show the history of all workouts done at the gym.
 
 This tab has 3 functions: Add, search and clone movements.
 
-The first option will be clone, on the button "Clone Stream Fitness Video Movements". By clicking on this, a little modal will open up on the screen, asking if you want to clone the Stream Fitness movement library videos to your channel. If click yes, the whole library will be cloned, if click no, the modal will close and nothing will be changed.
+The first option will be to clone, on the button "Clone Stream Fitness Video Movements". A little modal will open up on the screen by clicking on this, asking if you want to clone the Stream Fitness movement library videos to your channel. If click yes, the whole library will be cloned, if click no, the modal will close and nothing will be changed.
 
 Underneath the clone button, will be available a search bar to find a movement by the name. Under this, will be shown cards with pre-defined movements. You can add media to show how the movement should be executed. Yet on the card, you can change or delete the media of the movement.
 
 **4.12 Members**
+
+The area to manage the people who make part of the gym.
+
+
 
 **4.13 Playlist**
 
