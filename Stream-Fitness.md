@@ -341,7 +341,11 @@ Show a table with all the Active membership users and the plan.
 
 This is the most complete report. The first feature to be adjusted is the start and end date for the search. Underneath, will be shown the cards with the value of Membership, Store, Competitions, Playlist, and offline. Will be shown beside the cards, a big box with the following values already calculated by type: Income, Online and Offline, Channel Plan, Refunds, Credits Used, Taxes, Stripe Fees, Uncaptured Refunds, and Revenue.
 
-Underneath of values cards and total values, a Payments table will be shown what was sold, how it was paid, and the status, and values of charges, fees, and revenue.
+Underneath values cards and total values, a Payments table will be shown what was sold, how it was paid, and the status, and values of charges, fees, and revenue.
+
+After the Payments table, a bar graphic will be available, showing the income from the last 12 months with checkboxes to filter what values will be counted. These checkboxes are Membership, Store, Offline, Competitions, and Playlist.
+
+And the last graphic is a bar graphic too, showing the revenue from the last 12 months.
 
 **4.14.3 Failed Payments**
 
