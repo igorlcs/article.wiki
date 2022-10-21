@@ -318,6 +318,11 @@ Underneath the tags, a search bar is available to find a person by name. Under t
 
 **4.13 Playlist**
 
+In this tab, you can add classes that can be sold for a better price, like a pack. By clicking on "+ Add New Playlist" a modal will open to choose the playlist name, if it will be active or not, and the package price.
+
+ _(Just a reminder: Channels makes 80% of all playlist purchases._
+_Once a package is purchased by any athlete, classes can no longer be added to a list. Keep your list set to inactive until you have added all classes included in this paid package)_
+
 **4.14 Reports**
 
 **4.15 Communication**
