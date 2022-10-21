@@ -308,9 +308,13 @@ Underneath the clone button, will be available a search bar to find a movement b
 
 **4.12 Members**
 
-The area to manage the people who make part of the gym.
+The area to manage the people who make part of the gym. 
 
+You can put new members by clicking on "Add Members", with will open a modal where you can upload them or add them manually.
 
+Another way to add members is by clicking on "Manual Pull". This will pull people from all the places tagged on the screen: Membership Actives, Membership Inactives, Followers, Imported, and Child.
+
+Underneath the tags, a search bar is available to find a person by name. Under this, a table with all users found and their information.
 
 **4.13 Playlist**
 
