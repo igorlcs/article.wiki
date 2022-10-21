@@ -267,6 +267,10 @@ Allow cancel: Yes or No;
 
 Limit 1 per user: Yes or No;
 
+Type: Online or/and In Person;
+
+Hybrid Access: checked or not;
+
 Renewal increment: Day, Week, Month, Year;
 
 Renews every Month: Choose the number;
@@ -285,7 +289,7 @@ Yet on this menu, is possible to add manually and see memberships. Will be avail
 
 On this tab, the first thing you will see is the recurring schedules, which can be deleted or extended the schedule. Will be shown other information like frequency, auto-renew, upcoming, and recorded. Another two buttons are available: Clone week and +Class. Underneath will be shown a table with the schedule.
 
-**4.11.2 - Templates**
+**4.11.2 Templates**
 
 This tab is where you can create and edit all templates for the channel. This template (when ready) will fill the form of creation.
 
@@ -326,6 +330,16 @@ A table will be shown underneath the add new playlist button, with the informati
 _Once a package is purchased by any athlete, classes can no longer be added to a list. Keep your list set to inactive until you have added all classes included in this paid package)_
 
 **4.14 Reports**
+
+This tab shows all financial reports of the channel.
+
+**4.14.1 Membership Report**
+
+Show a table with all the Active membership users and the plan.
+
+**4.14.2 Revenue Report**
+
+This is the most complete report. The first feature to be adjusted is the start and end date for the search. Underneath, will be shown the cards with the value of Membership, Store, Competitions, Playlist, and offline.
 
 **4.15 Communication**
 
