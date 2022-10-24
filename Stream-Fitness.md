@@ -351,6 +351,12 @@ And the last graphic is a bar graphic too, showing the revenue from the last 12 
 
 This tab will show all payments that failed. The table will show the following information about the payment: Type, Date, Method, Status, total, and the Sale Tax.
 
+**4.14.4 Class Performance**
+
+This tab show first at the top 2 cards: "Best times for current channel users" and "Best times for all stream users". These cards are a comparison between the actual channel and all the other channels.
+
+Underneath the two best time cards, there is available a table, with shows the detailed performance of all classes from the channel with the following info: ID, Name, Type, Coach, Date, In-Person, Online, check-ins, On Demand, Total, and Views.
+
 **4.15 Communication**
 
 **4.16 Store**
