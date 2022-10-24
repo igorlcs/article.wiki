@@ -353,9 +353,11 @@ This tab will show all payments that failed. The table will show the following i
 
 **4.14.4 Class Performance**
 
-This tab show first at the top 2 cards: "Best times for current channel users" and "Best times for all stream users". These cards are a comparison between the actual channel and all the other channels.
+This tab shows first on the top 2 cards: "Best times for current channel users" and "Best times for all stream users". These cards are a comparison between the actual channel and all the other channels.
 
 Underneath the two best time cards, there is available a table, with shows the detailed performance of all classes from the channel with the following info: ID, Name, Type, Coach, Date, In-Person, Online, check-ins, On Demand, Total, and Views.
+
+The last table is a Summary by class name. This table will list separated by class name and with the following information: Name, Classes, In-Person, Online, Check-ins, On-Demand, Total, and Views.
 
 **4.15 Communication**
 
