@@ -349,6 +349,8 @@ And the last graphic is a bar graphic too, showing the revenue from the last 12 
 
 **4.14.3 Failed Payments**
 
+This tab will show all payments that failed  
+
 **4.15 Communication**
 
 **4.16 Store**
