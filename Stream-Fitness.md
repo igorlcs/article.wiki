@@ -349,7 +349,7 @@ And the last graphic is a bar graphic too, showing the revenue from the last 12 
 
 **4.14.3 Failed Payments**
 
-This tab will show all payments that failed  
+This tab will show all payments that failed. The table will show the following information about the payment: Type, Date, Method, Status, total, and the Sale Tax.
 
 **4.15 Communication**
 
