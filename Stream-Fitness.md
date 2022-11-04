@@ -364,5 +364,7 @@ The last table is a Summary by class name. This table will list separated by cla
 **4.16 Store**
 
 ### 5. System Rules
+
+A cooldown (1 minute) is applied for all kinds of purchases, except for channel plans.
 ### 6. Releases
 ### 7. Next Steps
