@@ -359,6 +359,14 @@ Underneath the two best time cards, there is available a table, with shows the d
 
 The last table is a Summary by class name. This table will list separated by class name and with the following information: Name, Classes, In-Person, Online, Check-ins, On-Demand, Total, and Views.
 
+**4.14.5 At-Risk Members**
+
+This report shows members who attended classes in the past, but who stopped attending.
+
+**4.14.6 Coaches reports**
+
+_It will be removed._
+
 **4.15 Communication**
 
 **4.16 Store**
