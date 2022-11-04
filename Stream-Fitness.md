@@ -363,9 +363,19 @@ The last table is a Summary by class name. This table will list separated by cla
 
 This report shows members who attended classes in the past, but who stopped attending.
 
-**4.14.6 Coaches reports**
+_**4.14.6 Coaches reports**_
 
 _It will be removed._
+
+**4.14.6 Store Orders**
+
+This screen shows a table with all orders made in the store of gym. Can set a data range to filter that. At the side of the data range, a drop-down button will be available to filter the list by category (based on the channel categories).
+
+This table will display the Username, Product, Option, Date, Delivery, Offline, Qty (quantity), Price, and Total.
+
+**4.14.7 Waivers**
+
+This screen shows the list of all those who need or who have already accepted the terms of the channel. Next to each name, the status (yes or no) is displayed and then a red button (Check) or a green button (Uncheck) based on the status it is in.
 
 **4.15 Communication**
 
