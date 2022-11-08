@@ -195,7 +195,7 @@ Is important to say, that after creating a partnership, 2 buttons will be availa
 
 **Info:** This tab will show all info from the selected partner on the left side, and stripe info on the right.
 
-**Store:** This tab is where can be added new categories, discount codes, will be added and listed products to sell.
+**Store:** This tab is where can be added new categories, and discount codes will be added, and listed products to sell.
 
 **Library:** This tab will show all the movements to create a program.
 
@@ -377,9 +377,14 @@ This table will display the Username, Product, Option, Date, Delivery, Offline, 
 
 This screen shows the list of all those who need or who have already accepted the terms of the channel. Next to each name, the status (yes or no) is displayed and then a red button (Check) or a green button (Uncheck) based on the status it is in.
 
+**4.14.8 Birthday Report**
+
+This report lists the users registered on the channel with their birthdays. The table will show the Username, Phone, Email, and Birthday.
 **4.15 Communication**
 
-**4.16 Store**
+**4.16 Attendance Report**
+
+
 
 ### 5. System Rules
 
