@@ -2,6 +2,9 @@
 
 ## Summary
 ### 1. What is Stream Fitness?
+
+Stream Fitness is basically a complete system to manage a gym or online classes focused on physical exercise activities. This system covers presence management, various forms of payment (either for membership or purchases at the store), competitions, financial management of the channel, store and competitions, management and support of coaches, among other options that can make the control more agile and efficient of your business.
+
 ### 2. Technologies
 
 Ruby v2.5.1
