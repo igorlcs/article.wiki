@@ -389,15 +389,19 @@ This report shows a table with all attendance of each user of the channel. the t
 
 This tab has services linked to sending messages to channel users.
 
-**4.15.1 Messages**
+**4.15.1 Messages tab**
 
 This screen shows the message service in three blocks: Send Messages, Checkbox of the user's group, and Sent Messages.
 
-'Send Message' will have 3 radio buttons to choose: SMS, Email, or Push Notification. On the message field, you can put a text and/or use the Keyshorts by clicking on them. Also, an Upload Image button will be available. If the Email checkbox is checked, two new fields will be available: subject and Add Attachment. If Push notification is checked, Upload Image and Add Attachment will not be available.
+'Send Message' will have 3 radio buttons to choose from: SMS, Email, or Push Notification. On the message field, you can put a text and/or use the Keyshorts by clicking on them. Also, an Upload Image button will be available. If the Email checkbox is checked, two new fields will be available: subject and Add Attachment. If Push notification is checked, Upload Image and Add Attachment will not be available.
 
-Beside "send message", the checkboxes of users are separated into Staff, Membership Inactive, Membership Active, Customer, Imported, Child, Custom, and Competitions.
+Next to "send message", users' checkboxes are separated into Staff, Membership Inactive, Membership Active, Customer, Imported, Child, Custom, and Competitions.
 
 Underneath Messages and Checkboxes will be displayed a table with the status of the messages sent. Will be shown Text, Date, Method, Status, a Green person icon, a red person icon, and 2 more buttons at the end: A red button with a white person icon that opens a modal with the user info (text, Name, Email, phone, and status) and the red button with white papers will copy the message sent.
+
+**4.15.2 Anouncements tab**
+
+In this tab is possible to create an announcement for all the people registered on the channel. A table with all the announcements will be displayed with Text, Start Date, End Date, Clone, and Edit buttons.
 
 ### 5. System Rules
 
