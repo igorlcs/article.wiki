@@ -3,7 +3,7 @@
 ## Summary
 ### 1. What is Stream Fitness?
 
-Stream Fitness is basically a complete system to manage a gym or online classes focused on physical exercise activities. This system covers presence management, various forms of payment (either for membership or purchases at the store), competitions, financial management of the channel, store and competitions, management and support of coaches, among other options that can make the control more agile and efficient of your business.
+Stream Fitness is a complete system to manage a gym or online classes focused on physical exercise activities. This system covers presence management, various forms of payment (either for membership or purchases at the store), competitions, financial management of the channel, store and competitions, management and support of coaches, among other options that can make the control more agile and efficient of your business.
 
 ### 2. Technologies
 
@@ -25,7 +25,7 @@ Run `rails db:migrate` to apply all Schema alterations.
 
 To use this project properly is necessary to replace the credential files inside the project. Ask for an administrator for the updated credential files, then go to the project folder **Config** > **Credentials** and replace the files. With the system console, run the `EDITOR=nano rails credentials:edit --environment development` command to edit **YOUR** database information access (username and password).
 
-When credentials were altered, run `rails s` command to start the project.
+When credentials were altered, run the `rails s` command to start the project.
 
 This project work with another one made in React. To use the web functions, you will need to clone the Stream Web project: `git clone git@bitbucket.org:stream-fitness/stream-web.git`
 
@@ -71,7 +71,7 @@ Children: will let you add your children to execute exercises.
 
 Payments: Will show all payment history, including memberships, plan renews, values about partners, and competitions.
 
-Favorites: Will show all channels that the user favorited.
+Favorites: Will show all channels thafavoritesr favorited.
 
 Playlists: Show the playlists that were bought.
 
@@ -404,7 +404,13 @@ Underneath Messages and Checkboxes will be displayed a table with the status of 
 
 **4.15.2 Anouncements tab**
 
-In this tab is possible to create an announcement for all the people registered on the channel. A table with all the announcements will be displayed with Text, Start Date, End Date, Clone, and Edit buttons.
+In this tab is possible to create an announcement for all the people registered on the channel. A table with all the announcements will be displayed with Text, Start Date, End Date, Clone, and Edit buttons. After creation, the announcement cannot be deleted.
+
+**4.15.3 Automated tab**
+
+This tab is the place where you can set automated messages to be sent based on the "event" that you choose. In the automated template, the following field will be available (and they are mandatory/required) will be filled: Subject, Message (key shorts available for messages), Type (Recurring, Member Anniversary, First Membership, Registration Lapse, Total Chasses Range, Total classes Overal), Frequency (Week, Month and year and start date). Next to this template, a box with channel members will be available to check. A vídeo link can be used on this same modal.
+
+Underneath this modal, a table will be displayed listing all the automated messages created with the following information: Text, Start Date, Type, Last, Method, Frequency, Remove and View buttons.
 
 ### 5. System Rules
 
